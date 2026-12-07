@@ -68,7 +68,7 @@ Inventário: discord-inventory-2026-12-07.txt, com ~190 canais; ~130 ativos e 11
 ### Subnets
 - SN1 apex: COMMUNITY diz que o set escondido é sondado com muitas hotkeys e que se submetem cópias irmãs do vencedor, o que funciona como lotaria. TEAM (Macrocosmos): na Wiki Compression v0.2.0 a amostra passa a ser secreta. Há moat de sybil.
 - SN2 danilabs: TEAM diz que o workflow de miner ainda está em teste e que o baseload vai subir. COMMUNITY reporta o bug do max_concurrency no v0.2.2. Não há resposta clara sobre se novos miners recebem peso.
-- SN3 teutonic: treino com datasets da NVIDIA Nemotron e avaliação reproduzível. A comunidade diz que as coroas iam para quem tinha GPUs de topo. É GPU pesada.
+- SN3 teutonic: treino com datasets da NVIDIA Nemotron e avaliação reprodutível. A comunidade diz que as coroas iam para quem tinha GPUs de topo. É GPU pesada.
 - SN4 targon: double-count na receita pública, corrigido. O suporte passou para o Discord da Targon.
 - SN5 hone: TEAM (Owner) diz que "several teams competing" e que os testes ficaram mais duros. COMMUNITY aponta a vantagem de custo de quem tem vários slots.
 - SN6 numinous: anti-duplicação semântica em vigor; perguntas fechadas baseadas no knowledge graph esta semana.
@@ -115,3 +115,78 @@ Inventário: discord-inventory-2026-12-07.txt, com ~190 canais; ~130 ativos e 11
 - SN47 optia: canal a ser reclamado; min_burn de 0,1 TAO.
 - SN48 quantum-c: computação quântica (github.com/qbittensor-labs/quantum-compute). Requisitos pouco claros (stake de 5k alpha?).
 - SN49 nepher: coldkey antiga do owner comprometida e alpha despejado. RED FLAG.
+
+## Lote 6: lido a 2026-12-07 ~22:57 (Lisboa), SN51-66; ~1-2 ecrãs por canal
+- SN51 lium-io: aluguer de GPU. Nada relevante.
+- SN52 e SN59 unclaimed: TEAM (Kat, CM) desaconselha participar em subnets sem dono; na SN52 a emissão está desligada. RED FLAG.
+- SN53 engy: inferência em GPUs de datacenter (8×B300), sem pool para RTX 5090. A penalização de uptime começa na epoch 26 (09/12). COMMUNITY queixa-se de levantamentos sem resposta. Não serve.
+- SN54 yanez: dashboard em tao-ui-dashboard.yanez.ai, Phase 5 em sandbox. COMMUNITY reclama de pagamentos atrasados.
+- SN55 niome: king-of-the-hill com margem de 2,5% para destronar e submissões pagas. COMMUNITY acusa cópia do modelo do rei. RED FLAG.
+- SN56 gradients: COMMUNITY reporta um validador desconhecido, cuja coldkey tem 303 hotkeys, a puxar repos privados dos miners. TEAM (owner) diz que a segurança é responsabilidade de cada miner. Torneios com GPU.
+- SN57 roa: testnet 615. Anti-sybil por linked_uids e juízes cegos de 3 famílias de modelos (roa-network/roa-subnet, @RepublicofAgent). Vigiar quando for para a mainnet.
+- SN58 attune: robótica com gravação de vídeo. Mantém RED FLAG.
+- SN60 bitsec: miners usam OpenRouter (custo de API) e aguardam nova competição. Sem resposta da equipa.
+- SN61 red-team: o desafio BV-2 é competitivo (>20 passes por dia) e o BEX vai ser descontinuado. Mantém RED FLAG.
+- SN62 ridges: dono ausente e alegada aquisição pela Latent, que estaria a vender. Mantém RED FLAG.
+- SN63 enigma: quebrar chaves ECC numa 1×PRO6000 durante 4 h; COMMUNITY diz que passar é sorte. GPU.
+- SN64 chutes: inferência em GPU; o billing é feito através de Gamma.
+- SN65 tpn: compressão de modelos, o vencedor leva tudo. GPU.
+- SN66 conjectures (Dendrite): competições de kernels; novas competições de agentes em desenvolvimento.
+
+## Lote 7: lido a 2026-12-07 ~23:01 (Lisboa), SN67-84
+- SN67 harnyx: miners com BYOK (chave própria de pesquisa Octen) e SDK em github.com/harnyx/harnyx (@harnyx_ai). Baseada em API, provavelmente corre em CPU. Por analisar.
+- SN68 nova: o miner submete código gerador de moléculas. O campeão só cai com +0,1 e 4 vitórias, o que é um moat do campeão. Links: github.com/metanova-labs/nova-blueprint.
+- SN69 herald: PR e media, parece pré-lançamento.
+- SN70 fugal: o owner fala em burn e lock de alpha. Sem detalhes de mineração.
+- SN71 leadpoet: proibido fazer logging das chamadas aos modelos; há burn parcial.
+- SN72 coldev: miners submetem PRs ao repo dtaostats e fazem commit on-chain. Código Python, sem hardware.
+- SN73 elenost: não está viva depois do owner swap. RED FLAG.
+- SN74 gittensor: sem equipa visível.
+- SN75 hippius: COMMUNITY diz que um miner tem metade dos dados armazenados, por verificar. Há moat de storage.
+- SN76 ormas: TEAM: SDK v0.0.6 (github.com/heroncovelabs/ormas-subnet), instalação com install.sh, depois `ormas-miner register` e `doctor`. Tarefas de código Python/Node graded, com qualquer modelo. O slot parece pedir email à equipa. É baseada em API ou LLM. Por analisar.
+- SN77 liquidity: houve um exploit e é preciso re-registar no xn77.xyz. O miner fornece liquidez, o que exige capital.
+- SN78 sentinel: onboarding só por convite, com teste de hardware; trial de 1 semana.
+- SN80 openroboto: tarefas presas; robótica.
+- SN81 reliquary: só 10% da emissão vai para a tarefa base; geração em Qwen (GPU). Sem receita.
+- SN82 noah: o burn de miners continua ligado. O moderador diz que há um forte grandfather effect e que os novos quase não têm hipótese. RED FLAG.
+- SN83 cliqueai: COMMUNITY (auditoria) diz que 6 frotas têm 232 de 256 UIDs, com gamma 32. RED FLAG (confirma).
+- SN84 soren: sem tráfego para miners, acusações de self-mining. RED FLAG.
+
+## Lote 8: lido a 2026-12-07 ~23:05 (Lisboa), SN85-102; só as últimas ~15-25 mensagens
+- SN85 vidaio: a comp 007 é dobragem de vídeo, offline numa A100 80GB. GPU.
+- SN86 unclaimed: sem dono. RED FLAG.
+- SN87 provenonce: em shadow rounds sem pagamento; ainda não paga na mainnet. github.com/provenonce-ai/sn87-provenonce-public. Vigiar.
+- SN88 investing: MetaTrader a 55%. Mineração por estratégias de trading.
+- SN89 infinitequant: desafios exigem 500 alpha em stake, o owner não responde e as alterações de score penalizam hotkeys novos. RED FLAG.
+- SN90 kubetee: TEE e gamma em integração; hardware desconhecido.
+- SN91 cascade: king-of-the-hill e cópias quase idênticas do rei; barra fixa de 3%. Moat do rei.
+- SN92 reax: as regras mudam sem aviso; TEE opcional.
+- SN93 bitcast: minerar no X exige 15 000 alpha em stake. RED FLAG (barreira de capital).
+- SN94 cathedral: sem dados.
+- SN95 actual: desconfiança forte no owner. RED FLAG.
+- SN96 verathos: o owner anuncia o fim do desenvolvimento e handover, com vendas semanais. RED FLAG.
+- SN97 ingot (Dendrite): 3 slots, um por competição, o vencedor leva tudo. RED FLAG para iniciantes.
+- SN98 neverplayalone: npabench com agentes open source; perguntas sobre self-mining.
+- SN99 axonry: investimento de 100 TAO; o vencedor atual é o tesouro.
+- SN100 cortex: equipa calada.
+- SN101: alegada farm de 116 hotkeys. RED FLAG (confirma).
+- SN102 connito-ai: submissão de modelos no HF; validador em baixo no fim de semana.
+
+## Lote 9: lido a 2026-12-07 ~23:09 (Lisboa), SN103-128; só as últimas ~12-20 mensagens
+- SN103 terza: sem dados de mineração.
+- SN105 beam: room workers com download de chunks do HF; uma falha baixa a fiabilidade durante 24 h.
+- SN106 nodexo: executores GPU (5090/B200). GPU.
+- SN107 minos: miners usam agentes de código (Codex, Claude) em tarefas genómicas; rounds pré-commitados (github.com/minos-protocol/minos_round_selector). Custo de API. Por analisar.
+- SN108 chipforge: Quest 3, melhoria mínima de 10%.
+- SN110 greencompute: rendas de GPU via Gamma.
+- SN111 claims: extração de resultados científicos com pipeline (GitHub DeSciClaims/Claims v2.1.0); rescoring depois de bug. Por analisar se for CPU.
+- SN112 thor: anotação para robótica; primeira receita de $20k e buyback de 26,99 TAO.
+- SN113 elo: registo de 1 TAO, round 1 ~10/12.
+- SN114 bitts: ex-SOMA (Dendrite), produto novo.
+- SN117 everyframe e SN119 satori: só promo.
+- SN118 ditto: duelos de geradores, scoring lento.
+- SN121 sundae-bar: o miner submete skill bundles (SKILL.md ≤10 KB) para um agente deepseek; os juízes são Claude haiku. Só texto, provavelmente CPU. COMMUNITY pergunta sobre multi-hotkey e cópia dos bundles públicos do top 10. Por analisar.
+- SN122 cookingtao: mineração por UI; receita em novembro de $97,73.
+- SN123 mantis: trades com stop <50 bp ficam inválidos.
+- SN126 attelier: miners ainda "coming soon".
+- SN128 byteleap: alegação de self-mining do owner.
