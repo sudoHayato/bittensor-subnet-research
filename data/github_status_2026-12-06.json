@@ -1,0 +1,415 @@
+{
+ "5": {
+  "repo": "https://github.com/hone-subnet-org/hone-subnet",
+  "full": "hone-subnet-org/hone-subnet",
+  "pushed_at": "2026-11-26T19:15:16Z",
+  "last_commit": "2026-11-26T19:15:16Z",
+  "archived": false,
+  "stars": 2,
+  "default_branch": "main",
+  "open_issues": 5,
+  "created": "2026-07-29T20:24:45Z"
+ },
+ "28": {
+  "repo": "https://github.com/taostat/gm-miner",
+  "full": "taostat/gm-miner",
+  "pushed_at": "2026-12-06T02:08:32Z",
+  "last_commit": "2026-12-03T20:40:03Z",
+  "archived": false,
+  "stars": 2,
+  "default_branch": "main",
+  "open_issues": 32,
+  "created": "2026-05-16T07:43:28Z"
+ },
+ "83": {
+  "repo": "https://github.com/toptensor/CliqueAI",
+  "full": "toptensor/CliqueAI",
+  "pushed_at": "2026-10-05T06:34:54Z",
+  "last_commit": "2026-07-21T18:23:04Z",
+  "archived": false,
+  "stars": 4,
+  "default_branch": "main",
+  "open_issues": 1,
+  "created": "2025-08-25T10:34:41Z"
+ },
+ "50": {
+  "repo": "https://github.com/mode-network/synth-subnet",
+  "err": "Moved Permanently"
+ },
+ "62": {
+  "repo": "https://github.com/ridgesai/ridges",
+  "full": "ridgesai/ridges",
+  "pushed_at": "2026-11-26T20:00:13Z",
+  "last_commit": "2026-11-16T21:10:46Z",
+  "archived": false,
+  "stars": 91,
+  "default_branch": "main",
+  "open_issues": 32,
+  "created": "2025-05-23T16:16:24Z"
+ },
+ "24": {
+  "repo": "https://github.com/misscomputer/mscomputer-miner",
+  "full": "misscomputer/mscomputer-miner",
+  "pushed_at": "2026-12-02T20:31:24Z",
+  "last_commit": "2026-12-03T00:00:00Z",
+  "archived": false,
+  "stars": 4,
+  "default_branch": "main",
+  "open_issues": 1,
+  "created": "2026-11-15T18:26:57Z"
+ },
+ "7": {
+  "repo": "https://github.com/Tensorader/subnet",
+  "full": "Tensorader/subnet",
+  "pushed_at": "2026-12-05T10:22:18Z",
+  "last_commit": "2026-12-05T10:17:29Z",
+  "archived": false,
+  "stars": 0,
+  "default_branch": "main",
+  "open_issues": 3,
+  "created": "2026-11-26T01:49:54Z"
+ },
+ "101": {
+  "repo": "https://github.com/tag101-ai/tag101",
+  "full": "tag101-ai/tag101",
+  "pushed_at": "2026-10-14T02:06:53Z",
+  "last_commit": "2026-10-14T02:06:46Z",
+  "archived": false,
+  "stars": 0,
+  "default_branch": "main",
+  "open_issues": 3,
+  "created": "2026-06-10T04:06:20Z"
+ },
+ "79": {
+  "repo": "https://github.com/taos-im/sn-79",
+  "full": "taos-im/sn-79",
+  "pushed_at": "2026-12-04T11:34:43Z",
+  "last_commit": "2026-11-25T12:47:53Z",
+  "archived": false,
+  "stars": 7,
+  "default_branch": "main",
+  "open_issues": 1,
+  "created": "2025-05-07T13:37:47Z"
+ },
+ "33": {
+  "repo": "https://github.com/afterpartyai/bittensor-conversation-genome-project",
+  "full": "afterpartyai/bittensor-conversation-genome-project",
+  "pushed_at": "2026-11-30T20:47:59Z",
+  "last_commit": "2026-11-19T20:26:07Z",
+  "archived": false,
+  "stars": 25,
+  "default_branch": "main",
+  "open_issues": 3,
+  "created": "2024-05-06T23:55:33Z"
+ },
+ "13": {
+  "repo": "https://github.com/macrocosm-os/data-universe",
+  "full": "macrocosm-os/data-universe",
+  "pushed_at": "2026-12-03T19:50:02Z",
+  "last_commit": "2026-11-27T20:19:15Z",
+  "archived": false,
+  "stars": 81,
+  "default_branch": "main",
+  "open_issues": 29,
+  "created": "2023-11-28T04:59:58Z"
+ },
+ "22": {
+  "repo": "https://github.com/datura-ai/desearch",
+  "err": "Moved Permanently"
+ },
+ "41": {
+  "repo": "https://github.com/corvxai/almanac",
+  "full": "corvxai/almanac",
+  "pushed_at": "2026-11-18T01:05:14Z",
+  "last_commit": "2026-11-18T01:05:10Z",
+  "archived": false,
+  "stars": 3,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2026-04-30T16:23:39Z"
+ },
+ "92": {
+  "repo": "https://github.com/reaxlabs/reax-subnet",
+  "full": "reaxlabs/reax-subnet",
+  "pushed_at": "2026-12-06T18:57:49Z",
+  "last_commit": "2026-12-06T15:19:43Z",
+  "archived": false,
+  "stars": 3,
+  "default_branch": "main",
+  "open_issues": 8,
+  "created": "2026-10-10T16:54:08Z"
+ },
+ "132": {
+  "repo": "https://github.com/kitani-inc/kitani-subnet",
+  "full": "kitani-inc/kitani-subnet",
+  "pushed_at": "2026-12-06T18:31:01Z",
+  "last_commit": "2026-12-06T18:30:59Z",
+  "archived": false,
+  "stars": 0,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2026-12-02T23:47:16Z"
+ },
+ "11": {
+  "repo": "https://github.com/trajectoryRL/trajectoryRL",
+  "full": "trajectoryRL/trajectoryRL",
+  "pushed_at": "2026-11-30T01:51:08Z",
+  "last_commit": "2026-11-30T01:50:56Z",
+  "archived": false,
+  "stars": 23,
+  "default_branch": "main",
+  "open_issues": 11,
+  "created": "2026-02-03T19:46:22Z"
+ },
+ "61": {
+  "repo": "https://github.com/RedTeamSubnet/RedTeam",
+  "full": "RedTeamSubnet/RedTeam",
+  "pushed_at": "2026-11-28T03:01:59Z",
+  "last_commit": "2026-11-28T03:01:20Z",
+  "archived": false,
+  "stars": 31,
+  "default_branch": "main",
+  "open_issues": 11,
+  "created": "2024-11-12T20:55:08Z"
+ },
+ "44": {
+  "repo": "https://github.com/score-technologies/turbovision",
+  "full": "score-technologies/turbovision",
+  "pushed_at": "2026-12-06T08:57:03Z",
+  "last_commit": "2026-12-06T08:57:02Z",
+  "archived": false,
+  "stars": 8,
+  "default_branch": "main",
+  "open_issues": 12,
+  "created": "2025-09-05T09:06:43Z"
+ },
+ "80": {
+  "repo": "https://github.com/openroboto-ai/openroboto-subnet",
+  "full": "openroboto-ai/openroboto-subnet",
+  "pushed_at": "2026-10-05T07:57:59Z",
+  "last_commit": "2026-10-05T07:57:57Z",
+  "archived": false,
+  "stars": 3,
+  "default_branch": "main",
+  "open_issues": 1,
+  "created": "2026-07-29T11:28:44Z"
+ },
+ "58": {
+  "repo": "https://github.com/robotensor/attune-subnet",
+  "full": "robotensor/attune-subnet",
+  "pushed_at": "2026-11-20T14:09:39Z",
+  "last_commit": "2026-11-20T13:17:06Z",
+  "archived": false,
+  "stars": 2,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2026-10-06T10:06:09Z"
+ },
+ "114": {
+  "repo": "https://github.com/DendriteHQ/SOMA",
+  "full": "DendriteHQ/SOMA",
+  "pushed_at": "2026-11-17T15:23:46Z",
+  "last_commit": "2026-11-17T15:23:46Z",
+  "archived": false,
+  "stars": 8,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2026-02-27T14:20:50Z"
+ },
+ "51": {
+  "repo": "https://github.com/Datura-ai/lium-io",
+  "full": "Datura-ai/lium-io",
+  "pushed_at": "2026-12-06T19:08:16Z",
+  "last_commit": "2026-12-05T02:55:31Z",
+  "archived": false,
+  "stars": 45,
+  "default_branch": "main",
+  "open_issues": 90,
+  "created": "2024-07-04T02:19:51Z"
+ },
+ "64": {
+  "repo": "https://github.com/chutesai/chutes",
+  "full": "chutesai/chutes",
+  "pushed_at": "2026-07-23T11:03:44Z",
+  "last_commit": "2026-05-25T17:34:52Z",
+  "archived": false,
+  "stars": 89,
+  "default_branch": "main",
+  "open_issues": 24,
+  "created": "2024-11-06T11:06:07Z"
+ },
+ "8": {
+  "repo": "https://github.com/taoshidev/vanta-network",
+  "full": "taoshidev/vanta-network",
+  "pushed_at": "2026-12-06T05:26:49Z",
+  "last_commit": "2026-12-05T04:39:47Z",
+  "archived": false,
+  "stars": 81,
+  "default_branch": "main",
+  "open_issues": 23,
+  "created": "2024-01-26T00:31:07Z"
+ },
+ "120": {
+  "repo": "https://github.com/AffineFoundation/affine",
+  "full": "AffineFoundation/affine",
+  "pushed_at": "2026-12-06T18:47:19Z",
+  "last_commit": "2026-12-06T06:25:52Z",
+  "archived": false,
+  "stars": 6,
+  "default_branch": "main",
+  "open_issues": 165,
+  "created": "2026-08-04T18:55:06Z"
+ },
+ "107": {
+  "repo": "https://github.com/minos-protocol/minos_subnet",
+  "full": "minos-protocol/minos_subnet",
+  "pushed_at": "2026-11-29T05:24:03Z",
+  "last_commit": "2026-11-29T05:24:02Z",
+  "archived": false,
+  "stars": 14,
+  "default_branch": "main",
+  "open_issues": 2,
+  "created": "2026-02-23T04:54:27Z"
+ },
+ "93": {
+  "repo": "https://github.com/bitcast-network/bitcast",
+  "full": "bitcast-network/bitcast",
+  "pushed_at": "2026-12-06T15:35:07Z",
+  "last_commit": "2026-12-06T15:35:06Z",
+  "archived": false,
+  "stars": 10,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2025-04-25T10:05:50Z"
+ },
+ "35": {
+  "repo": "https://github.com/telureo/ttedu-subnet",
+  "full": "telureo/ttedu-subnet",
+  "pushed_at": "2026-12-01T21:37:07Z",
+  "last_commit": "2026-12-01T21:37:02Z",
+  "archived": false,
+  "stars": 0,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2026-11-27T17:09:52Z"
+ },
+ "116": {
+  "repo": "https://github.com/carbonphysicsai/Carbon",
+  "full": "carbonphysicsai/Carbon",
+  "pushed_at": "2026-12-05T12:37:17Z",
+  "last_commit": "2026-12-05T11:56:25Z",
+  "archived": false,
+  "stars": 7,
+  "default_branch": "main",
+  "open_issues": 42,
+  "created": "2026-07-09T19:06:41Z"
+ },
+ "56": {
+  "repo": "https://github.com/gradients-ai/G.O.D",
+  "full": "gradients-ai/G.O.D",
+  "pushed_at": "2026-12-05T00:28:00Z",
+  "last_commit": "2026-12-05T00:27:56Z",
+  "archived": false,
+  "stars": 39,
+  "default_branch": "main",
+  "open_issues": 70,
+  "created": "2024-11-27T13:28:52Z"
+ },
+ "53": {
+  "repo": "https://github.com/hanlinai/engy",
+  "full": "hanlinai/engy",
+  "pushed_at": "2026-11-27T12:02:06Z",
+  "last_commit": "2026-11-27T12:02:06Z",
+  "archived": false,
+  "stars": 8,
+  "default_branch": "main",
+  "open_issues": 10,
+  "created": "2026-07-06T21:37:09Z"
+ },
+ "105": {
+  "repo": "https://github.com/orgs/Beam-Network/repositories",
+  "err": "org page"
+ },
+ "9": {
+  "repo": "https://github.com/macrocosm-os/iota",
+  "full": "macrocosm-os/iota",
+  "pushed_at": "2026-11-01T09:01:20Z",
+  "last_commit": "2026-11-01T09:01:15Z",
+  "archived": false,
+  "stars": 36,
+  "default_branch": "main",
+  "open_issues": 36,
+  "created": "2025-05-30T15:07:10Z"
+ },
+ "14": {
+  "repo": "https://github.com/latent-to/cacheon",
+  "full": "latent-to/cacheon",
+  "pushed_at": "2026-12-03T11:01:15Z",
+  "last_commit": "2026-12-03T11:00:57Z",
+  "archived": false,
+  "stars": 4,
+  "default_branch": "main",
+  "open_issues": 7,
+  "created": "2026-05-31T13:18:14Z"
+ },
+ "15": {
+  "repo": "https://github.com/ORO-AI/oro",
+  "full": "ORO-AI/oro",
+  "pushed_at": "2026-11-28T22:28:31Z",
+  "last_commit": "2026-11-28T22:28:29Z",
+  "archived": false,
+  "stars": 24,
+  "default_branch": "main",
+  "open_issues": 5,
+  "created": "2026-01-31T01:33:54Z"
+ },
+ "110": null,
+ "90": {
+  "repo": "https://github.com/KubeTEE-AI/kubetee-subnet",
+  "full": "KubeTEE-AI/kubetee-subnet",
+  "pushed_at": "2026-12-05T19:40:43Z",
+  "last_commit": "2026-12-03T13:59:13Z",
+  "archived": false,
+  "stars": 3,
+  "default_branch": "main",
+  "open_issues": 5,
+  "created": "2026-07-30T15:07:30Z"
+ },
+ "117": {
+  "repo": "https://github.com/everyframe-studios/everyframe-miner",
+  "err": "Moved Permanently"
+ },
+ "129": {
+  "repo": "https://github.com/microtensor-io/microtensor-subnet",
+  "full": "microtensor-io/microtensor-subnet",
+  "pushed_at": "2026-12-06T11:19:15Z",
+  "last_commit": "2026-12-06T11:19:15Z",
+  "archived": false,
+  "stars": 5,
+  "default_branch": "main",
+  "open_issues": 8,
+  "created": "2026-08-15T12:22:38Z"
+ },
+ "3": {
+  "repo": "https://github.com/unarbos/teutonic",
+  "full": "unarbos/teutonic",
+  "pushed_at": "2026-12-04T14:19:10Z",
+  "last_commit": "2026-12-04T14:19:06Z",
+  "archived": false,
+  "stars": 13,
+  "default_branch": "main",
+  "open_issues": 0,
+  "created": "2026-04-12T23:04:07Z"
+ },
+ "4": {
+  "repo": "https://github.com/manifold-inc/targon",
+  "full": "manifold-inc/targon",
+  "pushed_at": "2026-12-05T19:07:07Z",
+  "last_commit": "2026-12-05T18:32:31Z",
+  "archived": false,
+  "stars": 72,
+  "default_branch": "main",
+  "open_issues": 4,
+  "created": "2023-09-27T20:23:15Z"
+ }
+}
