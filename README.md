@@ -4,7 +4,7 @@ Pesquisa independente sobre subnets da Bittensor, com foco em mining de TAO **ba
 
 > **Não é aconselhamento financeiro.** Os dados são snapshots de datas concretas, os ganhos são brutos (sem slippage, VPS, APIs ou impostos) e as conclusões podem ficar desatualizadas depressa. Verifica sempre nas fontes oficiais antes de registar um miner.
 
-**Última atualização:** 2026-12-07 (leituras do Discord até ~23:09 WET, Europe/Lisbon). Snapshot de dados da chain: 2026-12-06.
+**Última atualização:** 2026-12-07 (leituras do Discord até ~23:14 WET, Europe/Lisbon). Snapshot de dados da chain: 2026-12-06.
 
 ## Estrutura
 

@@ -190,3 +190,15 @@ Inventário: discord-inventory-2026-12-07.txt, com ~190 canais; ~130 ativos e 11
 - SN123 mantis: trades com stop <50 bp ficam inválidos.
 - SN126 attelier: miners ainda "coming soon".
 - SN128 byteleap: alegação de self-mining do owner.
+
+## Lote 10: lido a 2026-12-07 ~23:14 (Lisboa); canais de testnet (t・), #assign e #help
+- t163 safe-scan, t450 engram: nada relevante.
+- t292 polaris (Cathedral): agregação de compute confidencial; sem passos de miner.
+- t395 entangle: testnet parada desde junho.
+- t444 safeguard: auditoria de segurança de IA com mineração por IA ou humano no loop (github.com/MichaelTrestman/Safeguard-Subnet).
+- t498 canopy-mrv: anotação de imagens de satélite com modo agentic que exige GEMINI_API_KEY e porta aberta. É testnet; vigiar se for para a mainnet.
+- t501 taostatus: marketplace de agentes de auditoria; testnet de produção a 08/12.
+- t601 slopninja: deteção de texto de IA com modelos ONNX; mainnet no final do inverno. Guia em github.com/sam0x17/slop-ninja.
+- #help: maioritariamente burlas e disputas de coldkey. TEAM (CMs) remete para #faqs e avisa que a maioria das DMs são burlas.
+## Leitura completa: SN0-128 lidas até 2026-12-07 (amostras recentes, sem histórico profundo).
+Candidatas para análise quantitativa: SN12, SN46, SN76, SN67, SN121, SN107 e SN79 (já seguida).
