@@ -1,0 +1,1878 @@
+{
+ "1": {
+  "name": "Apex",
+  "unique_coldkeys": 71,
+  "top1_ck_uids": 24,
+  "top1_ck_emission_share": 0.5910294396445431,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   24,
+   20,
+   14
+  ]
+ },
+ "2": {
+  "name": "DaniLabs",
+  "unique_coldkeys": 37,
+  "top1_ck_uids": 83,
+  "top1_ck_emission_share": 1.0000000000000002,
+  "top5_ck_emission_share": 1.0000000000000002,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   83,
+   30,
+   20
+  ]
+ },
+ "3": {
+  "name": "Teutonic",
+  "unique_coldkeys": 20,
+  "top1_ck_uids": 118,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   118,
+   26,
+   17
+  ]
+ },
+ "4": {
+  "name": "Targon",
+  "unique_coldkeys": 57,
+  "top1_ck_uids": 23,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   23,
+   20,
+   18
+  ]
+ },
+ "5": {
+  "name": "Hone",
+  "unique_coldkeys": 32,
+  "top1_ck_uids": 38,
+  "top1_ck_emission_share": 0.17901043350542867,
+  "top5_ck_emission_share": 0.5837830455660267,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   38,
+   25,
+   24
+  ]
+ },
+ "6": {
+  "name": "Numinous",
+  "unique_coldkeys": 143,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": 0.33165325835711856,
+  "top5_ck_emission_share": 0.7263716467969654,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   8,
+   8
+  ]
+ },
+ "7": {
+  "name": "Tensorader",
+  "unique_coldkeys": 232,
+  "top1_ck_uids": 3,
+  "top1_ck_emission_share": 0.05507666316069208,
+  "top5_ck_emission_share": 0.20607840883479472,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   3,
+   3,
+   2
+  ]
+ },
+ "8": {
+  "name": "Vanta",
+  "unique_coldkeys": 49,
+  "top1_ck_uids": 40,
+  "top1_ck_emission_share": 0.9757435410323231,
+  "top5_ck_emission_share": 0.9908031101227509,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   40,
+   38,
+   27
+  ]
+ },
+ "9": {
+  "name": "iota",
+  "unique_coldkeys": 150,
+  "top1_ck_uids": 17,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   17,
+   16,
+   14
+  ]
+ },
+ "10": {
+  "name": "Pareton",
+  "unique_coldkeys": 80,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   30
+  ]
+ },
+ "11": {
+  "name": "TrajectoryRL",
+  "unique_coldkeys": 85,
+  "top1_ck_uids": 15,
+  "top1_ck_emission_share": 0.4080152428317457,
+  "top5_ck_emission_share": 0.9670649184163784,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   15,
+   12,
+   12
+  ]
+ },
+ "12": {
+  "name": "Horde",
+  "unique_coldkeys": 14,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": 0.9983718807386905,
+  "top5_ck_emission_share": 0.9999999999999998,
+  "owner_ck_emission_share": 0.9983718807386905,
+  "owner_ck_uids": 6,
+  "top3_ck_uids": [
+   30,
+   6,
+   3
+  ]
+ },
+ "13": {
+  "name": "Data Universe",
+  "unique_coldkeys": 146,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": 0.027727443275757165,
+  "top5_ck_emission_share": 0.13469118177482864,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   8,
+   7
+  ]
+ },
+ "14": {
+  "name": "Cacheon",
+  "unique_coldkeys": 35,
+  "top1_ck_uids": 189,
+  "top1_ck_emission_share": 0.3502285257219283,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   189,
+   14,
+   6
+  ]
+ },
+ "15": {
+  "name": "ORO",
+  "unique_coldkeys": 109,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": 0.09417991420930655,
+  "top5_ck_emission_share": 0.2904762678227618,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   8,
+   7
+  ]
+ },
+ "16": {
+  "name": "bitads",
+  "unique_coldkeys": 12,
+  "top1_ck_uids": 50,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   50,
+   10,
+   8
+  ]
+ },
+ "17": {
+  "name": "404\u2014GEN",
+  "unique_coldkeys": 101,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   15,
+   11
+  ]
+ },
+ "18": {
+  "name": "Zeus",
+  "unique_coldkeys": 86,
+  "top1_ck_uids": 31,
+  "top1_ck_emission_share": 0.6357463757953566,
+  "top5_ck_emission_share": 0.9751028980615106,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   31,
+   31,
+   27
+  ]
+ },
+ "19": {
+  "name": "blockmachine",
+  "unique_coldkeys": 186,
+  "top1_ck_uids": 31,
+  "top1_ck_emission_share": 0.1989749988550376,
+  "top5_ck_emission_share": 0.6986972065588154,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 1,
+  "top3_ck_uids": [
+   31,
+   7,
+   3
+  ]
+ },
+ "20": {
+  "name": "Witness",
+  "unique_coldkeys": 68,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   20,
+   15
+  ]
+ },
+ "21": {
+  "name": "AdTAO",
+  "unique_coldkeys": 141,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   8,
+   7
+  ]
+ },
+ "22": {
+  "name": "Desearch",
+  "unique_coldkeys": 13,
+  "top1_ck_uids": 45,
+  "top1_ck_emission_share": 0.1779408749123471,
+  "top5_ck_emission_share": 0.6933935070693619,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   45,
+   44,
+   42
+  ]
+ },
+ "23": {
+  "name": "Trishool",
+  "unique_coldkeys": 141,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   7,
+   6
+  ]
+ },
+ "24": {
+  "name": "ms.computer",
+  "unique_coldkeys": 112,
+  "top1_ck_uids": 102,
+  "top1_ck_emission_share": 0.3217865680724386,
+  "top5_ck_emission_share": 0.48039510336616276,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   102,
+   50,
+   45
+  ]
+ },
+ "25": {
+  "name": "UR",
+  "unique_coldkeys": 90,
+  "top1_ck_uids": 13,
+  "top1_ck_emission_share": 0.700660772468425,
+  "top5_ck_emission_share": 0.8689661736833331,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   13,
+   10,
+   6
+  ]
+ },
+ "26": {
+  "name": "Pocket",
+  "unique_coldkeys": 60,
+  "top1_ck_uids": 40,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   40,
+   19,
+   14
+  ]
+ },
+ "27": {
+  "name": "Komms",
+  "unique_coldkeys": 68,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   20,
+   20
+  ]
+ },
+ "28": {
+  "name": "SayGM",
+  "unique_coldkeys": 195,
+  "top1_ck_uids": 6,
+  "top1_ck_emission_share": 0.07301144831998538,
+  "top5_ck_emission_share": 0.23573396368312122,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   6,
+   6,
+   6
+  ]
+ },
+ "29": {
+  "name": "ho\u03c4floa\u03c4",
+  "unique_coldkeys": 41,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   30
+  ]
+ },
+ "30": {
+  "name": "Endure Network",
+  "unique_coldkeys": 22,
+  "top1_ck_uids": 13,
+  "top1_ck_emission_share": 0.3977256019414649,
+  "top5_ck_emission_share": 0.7582195707280791,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   13,
+   8,
+   8
+  ]
+ },
+ "31": {
+  "name": "rec4ll",
+  "unique_coldkeys": 250,
+  "top1_ck_uids": 1,
+  "top1_ck_emission_share": 0.004000000594173504,
+  "top5_ck_emission_share": 0.02000000297086752,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   1,
+   1,
+   1
+  ]
+ },
+ "32": {
+  "name": "ItsAI",
+  "unique_coldkeys": 88,
+  "top1_ck_uids": 61,
+  "top1_ck_emission_share": 0.15004948238710353,
+  "top5_ck_emission_share": 0.6225867684171313,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   61,
+   33,
+   32
+  ]
+ },
+ "33": {
+  "name": "ReadyAI",
+  "unique_coldkeys": 20,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": 0.11650992645857669,
+  "top5_ck_emission_share": 0.43192830197571735,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   23,
+   19
+  ]
+ },
+ "34": {
+  "name": "Yugos",
+  "unique_coldkeys": 79,
+  "top1_ck_uids": 48,
+  "top1_ck_emission_share": 0.8947368430593975,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   48,
+   32,
+   10
+  ]
+ },
+ "35": {
+  "name": "TTedu",
+  "unique_coldkeys": 66,
+  "top1_ck_uids": 25,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   25,
+   24,
+   23
+  ]
+ },
+ "36": {
+  "name": "Weir",
+  "unique_coldkeys": 16,
+  "top1_ck_uids": 46,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   46,
+   5,
+   4
+  ]
+ },
+ "37": {
+  "name": "Aurelius",
+  "unique_coldkeys": 52,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": 0.6573058533757798,
+  "top5_ck_emission_share": 0.9491313145168726,
+  "owner_ck_emission_share": 0.6573058533757798,
+  "owner_ck_uids": 1,
+  "top3_ck_uids": [
+   30,
+   30,
+   30
+  ]
+ },
+ "38": {
+  "name": "ChronoLLM",
+  "unique_coldkeys": 65,
+  "top1_ck_uids": 34,
+  "top1_ck_emission_share": 0.4754497830072042,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   34,
+   30,
+   13
+  ]
+ },
+ "39": {
+  "name": "Kokoah",
+  "unique_coldkeys": 88,
+  "top1_ck_uids": 43,
+  "top1_ck_emission_share": 0.36225438474372956,
+  "top5_ck_emission_share": 0.9980796436835281,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   43,
+   30,
+   23
+  ]
+ },
+ "40": {
+  "name": "Ralph",
+  "unique_coldkeys": 83,
+  "top1_ck_uids": 29,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   29,
+   16,
+   13
+  ]
+ },
+ "41": {
+  "name": "Almanac",
+  "unique_coldkeys": 187,
+  "top1_ck_uids": 16,
+  "top1_ck_emission_share": 0.14175076228833966,
+  "top5_ck_emission_share": 0.5061822157041153,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   16,
+   6,
+   6
+  ]
+ },
+ "42": {
+  "name": "CADmind",
+  "unique_coldkeys": 128,
+  "top1_ck_uids": 50,
+  "top1_ck_emission_share": 0.1140266532617096,
+  "top5_ck_emission_share": 0.49881985760111486,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   50,
+   30,
+   30
+  ]
+ },
+ "43": {
+  "name": "Graphite",
+  "unique_coldkeys": 68,
+  "top1_ck_uids": 36,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 4,
+  "top3_ck_uids": [
+   36,
+   22,
+   16
+  ]
+ },
+ "44": {
+  "name": "Score",
+  "unique_coldkeys": 97,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": 0.462493759941808,
+  "top5_ck_emission_share": 0.8247775402682627,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   10,
+   8
+  ]
+ },
+ "45": {
+  "name": "AlphaRidge.ai",
+  "unique_coldkeys": 110,
+  "top1_ck_uids": 56,
+  "top1_ck_emission_share": 0.22840702002420143,
+  "top5_ck_emission_share": 0.5572292132387385,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   56,
+   50,
+   10
+  ]
+ },
+ "46": {
+  "name": "Instant",
+  "unique_coldkeys": 148,
+  "top1_ck_uids": 21,
+  "top1_ck_emission_share": 0.36488937925457937,
+  "top5_ck_emission_share": 0.7641628097521543,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   21,
+   19,
+   7
+  ]
+ },
+ "47": {
+  "name": "Optia",
+  "unique_coldkeys": 87,
+  "top1_ck_uids": 43,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   43,
+   19,
+   10
+  ]
+ },
+ "48": {
+  "name": "Quantum Compute",
+  "unique_coldkeys": 64,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   11
+  ]
+ },
+ "49": {
+  "name": "Nepher Robotics",
+  "unique_coldkeys": 115,
+  "top1_ck_uids": 9,
+  "top1_ck_emission_share": 0.9519064612811884,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   9,
+   5,
+   5
+  ]
+ },
+ "50": {
+  "name": "Synth",
+  "unique_coldkeys": 91,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": 0.16470089624239162,
+  "top5_ck_emission_share": 0.5089283898321603,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   20,
+   20
+  ]
+ },
+ "51": {
+  "name": "lium.io",
+  "unique_coldkeys": 238,
+  "top1_ck_uids": 2,
+  "top1_ck_emission_share": 0.19232984376071263,
+  "top5_ck_emission_share": 0.5324342734600177,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   2,
+   2,
+   2
+  ]
+ },
+ "52": {
+  "name": "Dojo",
+  "unique_coldkeys": 50,
+  "top1_ck_uids": 22,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   22,
+   20,
+   20
+  ]
+ },
+ "53": {
+  "name": "engy",
+  "unique_coldkeys": 162,
+  "top1_ck_uids": 12,
+  "top1_ck_emission_share": 0.47669492372913125,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   12,
+   11,
+   10
+  ]
+ },
+ "54": {
+  "name": "Yanez",
+  "unique_coldkeys": 50,
+  "top1_ck_uids": 35,
+  "top1_ck_emission_share": 0.9532787150513756,
+  "top5_ck_emission_share": 0.9918950675242496,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   35,
+   28,
+   16
+  ]
+ },
+ "55": {
+  "name": "NIOME",
+  "unique_coldkeys": 28,
+  "top1_ck_uids": 92,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   92,
+   41,
+   31
+  ]
+ },
+ "56": {
+  "name": "Gradients",
+  "unique_coldkeys": 160,
+  "top1_ck_uids": 16,
+  "top1_ck_emission_share": 0.3676581266840323,
+  "top5_ck_emission_share": 0.8769877956469858,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   16,
+   14,
+   9
+  ]
+ },
+ "57": {
+  "name": "Roa",
+  "unique_coldkeys": 4,
+  "top1_ck_uids": 6,
+  "top1_ck_emission_share": 0.8334039787759553,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.8334039787759553,
+  "owner_ck_uids": 6,
+  "top3_ck_uids": [
+   6,
+   1,
+   1
+  ]
+ },
+ "58": {
+  "name": "Attune",
+  "unique_coldkeys": 167,
+  "top1_ck_uids": 37,
+  "top1_ck_emission_share": 0.1926750859467868,
+  "top5_ck_emission_share": 0.36470990534282244,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   37,
+   34,
+   32
+  ]
+ },
+ "59": {
+  "name": "agent-arena",
+  "unique_coldkeys": 34,
+  "top1_ck_uids": 50,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   50,
+   30,
+   30
+  ]
+ },
+ "60": {
+  "name": "Bitsec.ai",
+  "unique_coldkeys": 119,
+  "top1_ck_uids": 25,
+  "top1_ck_emission_share": 0.7700007644630805,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   25,
+   21,
+   10
+  ]
+ },
+ "61": {
+  "name": "RedTeam",
+  "unique_coldkeys": 233,
+  "top1_ck_uids": 3,
+  "top1_ck_emission_share": 0.24900625925519992,
+  "top5_ck_emission_share": 0.30543870459086775,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   3,
+   3,
+   2
+  ]
+ },
+ "62": {
+  "name": "Ridges",
+  "unique_coldkeys": 127,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": 0.09333981631109886,
+  "top5_ck_emission_share": 0.39768017003949757,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   8,
+   7
+  ]
+ },
+ "63": {
+  "name": "Enigma",
+  "unique_coldkeys": 96,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": 0.9998472374790807,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   10,
+   10
+  ]
+ },
+ "64": {
+  "name": "Chutes",
+  "unique_coldkeys": 167,
+  "top1_ck_uids": 18,
+  "top1_ck_emission_share": 0.27885865021927403,
+  "top5_ck_emission_share": 0.8084298664541222,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   18,
+   8,
+   8
+  ]
+ },
+ "65": {
+  "name": "True Performance Network",
+  "unique_coldkeys": 86,
+  "top1_ck_uids": 25,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   25,
+   6,
+   4
+  ]
+ },
+ "66": {
+  "name": "conjectures",
+  "unique_coldkeys": 17,
+  "top1_ck_uids": 137,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   137,
+   35,
+   16
+  ]
+ },
+ "67": {
+  "name": "Harnyx",
+  "unique_coldkeys": 42,
+  "top1_ck_uids": 80,
+  "top1_ck_emission_share": 0.3014517581790091,
+  "top5_ck_emission_share": 0.6729730969939739,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   80,
+   15,
+   15
+  ]
+ },
+ "68": {
+  "name": "NOVA",
+  "unique_coldkeys": 15,
+  "top1_ck_uids": 19,
+  "top1_ck_emission_share": 0.8620918257233202,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   19,
+   7,
+   7
+  ]
+ },
+ "69": {
+  "name": "Herald",
+  "unique_coldkeys": 40,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   30
+  ]
+ },
+ "70": {
+  "name": "Fugal",
+  "unique_coldkeys": 53,
+  "top1_ck_uids": 16,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   16,
+   15,
+   8
+  ]
+ },
+ "71": {
+  "name": "Leadpoet",
+  "unique_coldkeys": 41,
+  "top1_ck_uids": 34,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   34,
+   29,
+   20
+  ]
+ },
+ "72": {
+  "name": "coldev",
+  "unique_coldkeys": 65,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   6
+  ]
+ },
+ "73": {
+  "name": "Elenost",
+  "unique_coldkeys": 85,
+  "top1_ck_uids": 33,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   33,
+   19,
+   14
+  ]
+ },
+ "74": {
+  "name": "Gittensor",
+  "unique_coldkeys": 199,
+  "top1_ck_uids": 7,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   7,
+   5,
+   4
+  ]
+ },
+ "75": {
+  "name": "Hippius",
+  "unique_coldkeys": 71,
+  "top1_ck_uids": 31,
+  "top1_ck_emission_share": 0.9961648052641605,
+  "top5_ck_emission_share": 0.9982230271285784,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   31,
+   28,
+   15
+  ]
+ },
+ "76": {
+  "name": "Ormas",
+  "unique_coldkeys": 78,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": 0.4671467901495843,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   14,
+   12
+  ]
+ },
+ "77": {
+  "name": "Liquidity",
+  "unique_coldkeys": 140,
+  "top1_ck_uids": 16,
+  "top1_ck_emission_share": 0.31764324693990903,
+  "top5_ck_emission_share": 0.9134440442509401,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   16,
+   13,
+   13
+  ]
+ },
+ "78": {
+  "name": "Sentinel",
+  "unique_coldkeys": 41,
+  "top1_ck_uids": 43,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   43,
+   30,
+   27
+  ]
+ },
+ "79": {
+  "name": "MVTRX",
+  "unique_coldkeys": 53,
+  "top1_ck_uids": 40,
+  "top1_ck_emission_share": 0.16803846378679627,
+  "top5_ck_emission_share": 0.41436367266608054,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   40,
+   19,
+   12
+  ]
+ },
+ "80": {
+  "name": "OpenRoboto",
+  "unique_coldkeys": 88,
+  "top1_ck_uids": 55,
+  "top1_ck_emission_share": 0.31402549394823065,
+  "top5_ck_emission_share": 0.7640472934691688,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   55,
+   11,
+   10
+  ]
+ },
+ "81": {
+  "name": "Reliquary",
+  "unique_coldkeys": 59,
+  "top1_ck_uids": 46,
+  "top1_ck_emission_share": 0.07908588611849866,
+  "top5_ck_emission_share": 0.35671768014051414,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   46,
+   35,
+   16
+  ]
+ },
+ "82": {
+  "name": "Noah",
+  "unique_coldkeys": 21,
+  "top1_ck_uids": 32,
+  "top1_ck_emission_share": 0.43683414228623885,
+  "top5_ck_emission_share": 0.8729073288986873,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   32,
+   18,
+   8
+  ]
+ },
+ "83": {
+  "name": "CliqueAI",
+  "unique_coldkeys": 22,
+  "top1_ck_uids": 60,
+  "top1_ck_emission_share": 0.30433368778958486,
+  "top5_ck_emission_share": 0.9350460121376464,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   60,
+   40,
+   40
+  ]
+ },
+ "84": {
+  "name": "Soren",
+  "unique_coldkeys": 29,
+  "top1_ck_uids": 50,
+  "top1_ck_emission_share": 0.6043321642281625,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   50,
+   48,
+   41
+  ]
+ },
+ "85": {
+  "name": "Vidaio",
+  "unique_coldkeys": 215,
+  "top1_ck_uids": 6,
+  "top1_ck_emission_share": 0.5000000078320606,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   6,
+   5,
+   4
+  ]
+ },
+ "86": {
+  "name": "OnSale",
+  "unique_coldkeys": 3,
+  "top1_ck_uids": 1,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   1,
+   1,
+   1
+  ]
+ },
+ "87": {
+  "name": "Provenonce",
+  "unique_coldkeys": 22,
+  "top1_ck_uids": 43,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   43,
+   30,
+   30
+  ]
+ },
+ "88": {
+  "name": "Investing",
+  "unique_coldkeys": 205,
+  "top1_ck_uids": 5,
+  "top1_ck_emission_share": 0.18756389226110293,
+  "top5_ck_emission_share": 0.5453162093176708,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   5,
+   3,
+   3
+  ]
+ },
+ "89": {
+  "name": "InfiniteQuant",
+  "unique_coldkeys": 198,
+  "top1_ck_uids": 22,
+  "top1_ck_emission_share": 0.1564941598430127,
+  "top5_ck_emission_share": 0.471146119468084,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   22,
+   12,
+   5
+  ]
+ },
+ "90": {
+  "name": "KubeTEE",
+  "unique_coldkeys": 53,
+  "top1_ck_uids": 33,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   33,
+   20,
+   13
+  ]
+ },
+ "91": {
+  "name": "cascade",
+  "unique_coldkeys": 68,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   21,
+   20
+  ]
+ },
+ "92": {
+  "name": "REAX",
+  "unique_coldkeys": 143,
+  "top1_ck_uids": 22,
+  "top1_ck_emission_share": 0.24908840741457128,
+  "top5_ck_emission_share": 0.5256032964722793,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   22,
+   10,
+   5
+  ]
+ },
+ "93": {
+  "name": "Bitcast",
+  "unique_coldkeys": 155,
+  "top1_ck_uids": 12,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 1,
+  "top3_ck_uids": [
+   12,
+   12,
+   12
+  ]
+ },
+ "94": {
+  "name": "Cathedral",
+  "unique_coldkeys": 75,
+  "top1_ck_uids": 52,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   52,
+   28,
+   20
+  ]
+ },
+ "95": {
+  "name": "Actual",
+  "unique_coldkeys": 56,
+  "top1_ck_uids": 37,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   37,
+   22,
+   20
+  ]
+ },
+ "96": {
+  "name": "Verathos",
+  "unique_coldkeys": 119,
+  "top1_ck_uids": 18,
+  "top1_ck_emission_share": 0.48708456989722865,
+  "top5_ck_emission_share": 0.9302157836299286,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   18,
+   11,
+   8
+  ]
+ },
+ "97": {
+  "name": "Ingot",
+  "unique_coldkeys": 40,
+  "top1_ck_uids": 63,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   63,
+   37,
+   24
+  ]
+ },
+ "98": {
+  "name": "NeverPlayAlone",
+  "unique_coldkeys": 91,
+  "top1_ck_uids": 18,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   18,
+   15,
+   15
+  ]
+ },
+ "99": {
+  "name": "Axonry",
+  "unique_coldkeys": 55,
+  "top1_ck_uids": 37,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   37,
+   31,
+   23
+  ]
+ },
+ "100": {
+  "name": "Cortex",
+  "unique_coldkeys": 139,
+  "top1_ck_uids": 15,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   15,
+   14,
+   11
+  ]
+ },
+ "101": {
+  "name": "Tag101",
+  "unique_coldkeys": 23,
+  "top1_ck_uids": 116,
+  "top1_ck_emission_share": 0.5485359508879492,
+  "top5_ck_emission_share": 0.7025730827336348,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   116,
+   25,
+   7
+  ]
+ },
+ "102": {
+  "name": "ConnitoAI",
+  "unique_coldkeys": 27,
+  "top1_ck_uids": 50,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   50,
+   22,
+   22
+  ]
+ },
+ "103": {
+  "name": "Terza Inference",
+  "unique_coldkeys": 70,
+  "top1_ck_uids": 17,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   17,
+   12,
+   12
+  ]
+ },
+ "104": {
+  "name": "TAOstatus",
+  "unique_coldkeys": 16,
+  "top1_ck_uids": 23,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   23,
+   5,
+   4
+  ]
+ },
+ "105": {
+  "name": "Beam",
+  "unique_coldkeys": 118,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": 0.36697717615216086,
+  "top5_ck_emission_share": 0.6382344790670624,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   11,
+   10
+  ]
+ },
+ "106": {
+  "name": "Nodexo",
+  "unique_coldkeys": 77,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": 0.6570846966266901,
+  "top5_ck_emission_share": 0.9923297534310523,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   30
+  ]
+ },
+ "107": {
+  "name": "Minos",
+  "unique_coldkeys": 84,
+  "top1_ck_uids": 2,
+  "top1_ck_emission_share": 0.800017110554672,
+  "top5_ck_emission_share": 0.8795366210363026,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   2,
+   2,
+   2
+  ]
+ },
+ "108": {
+  "name": "ChipForge",
+  "unique_coldkeys": 127,
+  "top1_ck_uids": 7,
+  "top1_ck_emission_share": 0.740722658408952,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   7,
+   6,
+   6
+  ]
+ },
+ "109": {
+  "name": "armeni",
+  "unique_coldkeys": 117,
+  "top1_ck_uids": 21,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   21,
+   20,
+   14
+  ]
+ },
+ "110": {
+  "name": "Green Compute",
+  "unique_coldkeys": 44,
+  "top1_ck_uids": 56,
+  "top1_ck_emission_share": 0.6340901837576128,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   56,
+   25,
+   20
+  ]
+ },
+ "111": {
+  "name": "Claims",
+  "unique_coldkeys": 235,
+  "top1_ck_uids": 6,
+  "top1_ck_emission_share": 0.7000032066405011,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   6,
+   3,
+   3
+  ]
+ },
+ "112": {
+  "name": "THOR",
+  "unique_coldkeys": 72,
+  "top1_ck_uids": 24,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   24,
+   21,
+   20
+  ]
+ },
+ "113": {
+  "name": "Elo",
+  "unique_coldkeys": 28,
+  "top1_ck_uids": 77,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   77,
+   42,
+   26
+  ]
+ },
+ "114": {
+  "name": "bitts.io",
+  "unique_coldkeys": 87,
+  "top1_ck_uids": 17,
+  "top1_ck_emission_share": 0.9923687148983656,
+  "top5_ck_emission_share": 0.9947913450893606,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   17,
+   12,
+   8
+  ]
+ },
+ "115": {
+  "name": "MoirAI",
+  "unique_coldkeys": 26,
+  "top1_ck_uids": 43,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   43,
+   30,
+   30
+  ]
+ },
+ "116": {
+  "name": "Carbon",
+  "unique_coldkeys": 193,
+  "top1_ck_uids": 94,
+  "top1_ck_emission_share": 0.6843430886283709,
+  "top5_ck_emission_share": 0.99988179264065,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   94,
+   45,
+   44
+  ]
+ },
+ "117": {
+  "name": "everyframe.studio",
+  "unique_coldkeys": 126,
+  "top1_ck_uids": 9,
+  "top1_ck_emission_share": 0.47750988379970033,
+  "top5_ck_emission_share": 0.9712370473174213,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 4,
+  "top3_ck_uids": [
+   9,
+   8,
+   6
+  ]
+ },
+ "118": {
+  "name": "Ditto",
+  "unique_coldkeys": 195,
+  "top1_ck_uids": 12,
+  "top1_ck_emission_share": 0.3502169369768877,
+  "top5_ck_emission_share": 0.8248888646755013,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   12,
+   6,
+   5
+  ]
+ },
+ "119": {
+  "name": "CapabilityForge Next",
+  "unique_coldkeys": 43,
+  "top1_ck_uids": 30,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   30,
+   30,
+   30
+  ]
+ },
+ "120": {
+  "name": "Affine",
+  "unique_coldkeys": 135,
+  "top1_ck_uids": 93,
+  "top1_ck_emission_share": 0.9865937093816803,
+  "top5_ck_emission_share": 0.999725821469805,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   93,
+   85,
+   43
+  ]
+ },
+ "121": {
+  "name": "sundae_bar",
+  "unique_coldkeys": 155,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   10,
+   10
+  ]
+ },
+ "122": {
+  "name": "CookingTAO",
+  "unique_coldkeys": 40,
+  "top1_ck_uids": 24,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   24,
+   10,
+   10
+  ]
+ },
+ "123": {
+  "name": "MANTIS",
+  "unique_coldkeys": 89,
+  "top1_ck_uids": 26,
+  "top1_ck_emission_share": 0.19434742810705047,
+  "top5_ck_emission_share": 0.41609814783135013,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   26,
+   11,
+   9
+  ]
+ },
+ "124": {
+  "name": "Swarm",
+  "unique_coldkeys": 73,
+  "top1_ck_uids": 18,
+  "top1_ck_emission_share": 0.7316148528753841,
+  "top5_ck_emission_share": 0.9724193123177635,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   18,
+   16,
+   15
+  ]
+ },
+ "125": {
+  "name": "Refinery",
+  "unique_coldkeys": 76,
+  "top1_ck_uids": 10,
+  "top1_ck_emission_share": 0.6949085366259926,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   10,
+   8,
+   6
+  ]
+ },
+ "126": {
+  "name": "Attelier",
+  "unique_coldkeys": 102,
+  "top1_ck_uids": 8,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   8,
+   5,
+   5
+  ]
+ },
+ "127": {
+  "name": "Zils",
+  "unique_coldkeys": 85,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": 0.7036878958804107,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   20,
+   10
+  ]
+ },
+ "128": {
+  "name": "ByteLeap",
+  "unique_coldkeys": 143,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   12,
+   10
+  ]
+ },
+ "129": {
+  "name": "Microtensor",
+  "unique_coldkeys": 76,
+  "top1_ck_uids": 51,
+  "top1_ck_emission_share": 0.34285527457700954,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   51,
+   10,
+   10
+  ]
+ },
+ "130": {
+  "name": "sha",
+  "unique_coldkeys": 59,
+  "top1_ck_uids": 20,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   20,
+   15,
+   12
+  ]
+ },
+ "131": {
+  "name": "Unidroid",
+  "unique_coldkeys": 4,
+  "top1_ck_uids": 1,
+  "top1_ck_emission_share": 1.0,
+  "top5_ck_emission_share": 1.0,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   1,
+   1,
+   1
+  ]
+ },
+ "132": {
+  "name": "kitani",
+  "unique_coldkeys": 99,
+  "top1_ck_uids": 26,
+  "top1_ck_emission_share": 0.12271185561632283,
+  "top5_ck_emission_share": 0.3861524023571466,
+  "owner_ck_emission_share": 0.0,
+  "owner_ck_uids": 1,
+  "top3_ck_uids": [
+   26,
+   13,
+   11
+  ]
+ },
+ "133": {
+  "name": "signet",
+  "unique_coldkeys": 15,
+  "top1_ck_uids": 2,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   2,
+   1,
+   1
+  ]
+ },
+ "134": {
+  "name": "glagolitic_az",
+  "unique_coldkeys": 24,
+  "top1_ck_uids": 2,
+  "top1_ck_emission_share": null,
+  "top5_ck_emission_share": null,
+  "owner_ck_emission_share": null,
+  "owner_ck_uids": 0,
+  "top3_ck_uids": [
+   2,
+   2,
+   2
+  ]
+ }
+}
