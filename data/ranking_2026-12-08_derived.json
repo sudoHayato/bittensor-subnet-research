@@ -1,0 +1,2443 @@
+{
+ "description": "Derived aggregate metrics for subnet-analyses/ranking-2026-12-08.md. Incentive vector only (metagraph 'emission' includes validator dividends). Gross EUR/day, no slippage. Coldkeys anonymized to rank labels within each subnet (ck#1 = largest by incentive). No hotkey/coldkey addresses.",
+ "collected_local": "2026-12-07 23:18-23:47 WET (Europe/Lisbon)",
+ "tao_eur": 141.69,
+ "tao_usd": 154.01,
+ "incentive_metrics": {
+  "12": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 1466,
+   "immunity_days": 0.2,
+   "burn_tao": 0.0005,
+   "burn_eur": 0.07,
+   "alpha_price_tao": 0.004647,
+   "uids": 64,
+   "max_uids": 64,
+   "miners": 54,
+   "validators": 10,
+   "earning_miners": 7,
+   "miner_incentive_pool_eur_day": 1931.5,
+   "incentive_on_validator_uids": 0.005,
+   "incentive_on_owner_ck": 0.994,
+   "top1_share": 0.974,
+   "top10_share": 1.0,
+   "top20_share": 1.0,
+   "unique_coldkeys": 14,
+   "top1_ck_share": 0.999,
+   "top5_ck_share": 1.0,
+   "top_coldkeys": [
+    {
+     "uids": 6,
+     "share": 0.999,
+     "is_owner": true,
+     "rank": 1
+    },
+    {
+     "uids": 1,
+     "share": 0.001,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 3,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 1,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 30,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 9.63,
+   "buckets": {
+    "0-3": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "3-7": {
+     "n": 8,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "7-10": {
+     "n": 27,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "10-14": {
+     "n": 12,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "14-30": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "30-999": {
+     "n": 7,
+     "earning": 7,
+     "earning_share": 1.0,
+     "median_eur_day_all": 9.63,
+     "median_eur_day_earning": 9.63,
+     "share_of_miner_incentive": 1.0
+    }
+   },
+   "new_uids_10d": {
+    "n": 35,
+    "earning": 0,
+    "earning_share": 0.0,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": null,
+    "mean_eur_day": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "regs_last_7d": 8,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 36,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 39,
+     "survived": 0.795,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 5,
+     "survived": 0.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 12,
+    "uids": 47,
+    "coldkeys_earning": 0,
+    "coldkeys_earning_share": 0.0,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 0,
+    "share_of_miner_incentive": 0.0
+   },
+   "median_age_days_top20": 10.8
+  },
+  "46": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 10800,
+   "immunity_days": 1.5,
+   "burn_tao": 0.1,
+   "burn_eur": 14.17,
+   "alpha_price_tao": 0.002065,
+   "uids": 256,
+   "max_uids": 256,
+   "miners": 255,
+   "validators": 1,
+   "earning_miners": 11,
+   "miner_incentive_pool_eur_day": 861.5,
+   "incentive_on_validator_uids": 0.0,
+   "incentive_on_owner_ck": 0.0,
+   "top1_share": 0.442,
+   "top10_share": 0.999,
+   "top20_share": 1.0,
+   "unique_coldkeys": 149,
+   "top1_ck_share": 0.442,
+   "top5_ck_share": 0.987,
+   "top_coldkeys": [
+    {
+     "uids": 1,
+     "share": 0.442,
+     "is_owner": false,
+     "rank": 1
+    },
+    {
+     "uids": 1,
+     "share": 0.313,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 1,
+     "share": 0.148,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 1,
+     "share": 0.081,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 4,
+     "share": 0.004,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 2.59,
+   "buckets": {
+    "0-3": {
+     "n": 3,
+     "earning": 3,
+     "earning_share": 1.0,
+     "median_eur_day_all": 127.82,
+     "median_eur_day_earning": 127.82,
+     "share_of_miner_incentive": 0.542
+    },
+    "3-7": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "7-10": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "10-14": {
+     "n": 10,
+     "earning": 1,
+     "earning_share": 0.1,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 0.82,
+     "share_of_miner_incentive": 0.001
+    },
+    "14-30": {
+     "n": 2,
+     "earning": 1,
+     "earning_share": 0.5,
+     "median_eur_day_all": 1.1,
+     "median_eur_day_earning": 2.21,
+     "share_of_miner_incentive": 0.003
+    },
+    "30-999": {
+     "n": 240,
+     "earning": 6,
+     "earning_share": 0.025,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 2.58,
+     "share_of_miner_incentive": 0.455
+    }
+   },
+   "new_uids_10d": {
+    "n": 3,
+    "earning": 3,
+    "earning_share": 1.0,
+    "median_eur_day_all": 127.82,
+    "median_eur_day_earning": 127.82,
+    "mean_eur_day": 155.59,
+    "share_of_miner_incentive": 0.542
+   },
+   "regs_last_7d": 3,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 3,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 11,
+     "survived": 1.0,
+     "earning_now": 0.091,
+     "reached_median": 0.0
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 0,
+     "survived": null,
+     "earning_now": null,
+     "reached_median": null
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 6,
+    "uids": 14,
+    "coldkeys_earning": 4,
+    "coldkeys_earning_share": 0.667,
+    "median_eur_day_per_coldkey": 35.1,
+    "share_of_miner_incentive": 0.543
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 0,
+    "share_of_miner_incentive": 0.0
+   },
+   "median_age_days_top20": 52.2
+  },
+  "67": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 14400,
+   "immunity_days": 2.0,
+   "burn_tao": 0.0005,
+   "burn_eur": 0.07,
+   "alpha_price_tao": 0.002108,
+   "uids": 256,
+   "max_uids": 256,
+   "miners": 248,
+   "validators": 8,
+   "earning_miners": 207,
+   "miner_incentive_pool_eur_day": 875.2,
+   "incentive_on_validator_uids": 0.005,
+   "incentive_on_owner_ck": 0.005,
+   "top1_share": 0.005,
+   "top10_share": 0.048,
+   "top20_share": 0.097,
+   "unique_coldkeys": 35,
+   "top1_ck_share": 0.386,
+   "top5_ck_share": 0.647,
+   "top_coldkeys": [
+    {
+     "uids": 90,
+     "share": 0.386,
+     "is_owner": false,
+     "rank": 1
+    },
+    {
+     "uids": 15,
+     "share": 0.072,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 15,
+     "share": 0.072,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 12,
+     "share": 0.058,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 12,
+     "share": 0.058,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 4.23,
+   "buckets": {
+    "0-3": {
+     "n": 71,
+     "earning": 37,
+     "earning_share": 0.521,
+     "median_eur_day_all": 4.23,
+     "median_eur_day_earning": 4.23,
+     "share_of_miner_incentive": 0.179
+    },
+    "3-7": {
+     "n": 147,
+     "earning": 140,
+     "earning_share": 0.952,
+     "median_eur_day_all": 4.23,
+     "median_eur_day_earning": 4.23,
+     "share_of_miner_incentive": 0.676
+    },
+    "7-10": {
+     "n": 18,
+     "earning": 18,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.23,
+     "median_eur_day_earning": 4.23,
+     "share_of_miner_incentive": 0.087
+    },
+    "10-14": {
+     "n": 11,
+     "earning": 11,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.23,
+     "median_eur_day_earning": 4.23,
+     "share_of_miner_incentive": 0.053
+    },
+    "14-30": {
+     "n": 1,
+     "earning": 1,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.23,
+     "median_eur_day_earning": 4.23,
+     "share_of_miner_incentive": 0.005
+    },
+    "30-999": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    }
+   },
+   "new_uids_10d": {
+    "n": 236,
+    "earning": 195,
+    "earning_share": 0.826,
+    "median_eur_day_all": 4.23,
+    "median_eur_day_earning": 4.23,
+    "mean_eur_day": 3.49,
+    "share_of_miner_incentive": 0.942
+   },
+   "regs_last_7d": 218,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 206,
+     "survived": 0.811,
+     "earning_now": 0.762,
+     "reached_median": 0.762
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 203,
+     "survived": 0.621,
+     "earning_now": 0.562,
+     "reached_median": 0.562
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 247,
+     "survived": 0.413,
+     "earning_now": 0.401,
+     "reached_median": 0.401
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 15,
+    "uids": 31,
+    "coldkeys_earning": 9,
+    "coldkeys_earning_share": 0.6,
+    "median_eur_day_per_coldkey": 4.23,
+    "share_of_miner_incentive": 0.068
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 216,
+    "share_of_miner_incentive": 0.928
+   },
+   "median_age_days_top20": 6.1
+  },
+  "76": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 5000,
+   "immunity_days": 0.69,
+   "burn_tao": 0.0005,
+   "burn_eur": 0.07,
+   "alpha_price_tao": 0.00258,
+   "uids": 256,
+   "max_uids": 256,
+   "miners": 250,
+   "validators": 6,
+   "earning_miners": 8,
+   "miner_incentive_pool_eur_day": 67.8,
+   "incentive_on_validator_uids": 0.93,
+   "incentive_on_owner_ck": 0.93,
+   "top1_share": 0.356,
+   "top10_share": 1.0,
+   "top20_share": 1.0,
+   "unique_coldkeys": 78,
+   "top1_ck_share": 0.356,
+   "top5_ck_share": 0.985,
+   "top_coldkeys": [
+    {
+     "uids": 1,
+     "share": 0.356,
+     "is_owner": false,
+     "rank": 1
+    },
+    {
+     "uids": 1,
+     "share": 0.354,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 1,
+     "share": 0.117,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 6,
+     "share": 0.098,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 1,
+     "share": 0.06,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 5.27,
+   "buckets": {
+    "0-3": {
+     "n": 4,
+     "earning": 1,
+     "earning_share": 0.25,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 4.09,
+     "share_of_miner_incentive": 0.06
+    },
+    "3-7": {
+     "n": 5,
+     "earning": 1,
+     "earning_share": 0.2,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 6.44,
+     "share_of_miner_incentive": 0.095
+    },
+    "7-10": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "10-14": {
+     "n": 16,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "14-30": {
+     "n": 16,
+     "earning": 2,
+     "earning_share": 0.125,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 0.1,
+     "share_of_miner_incentive": 0.003
+    },
+    "30-999": {
+     "n": 209,
+     "earning": 4,
+     "earning_share": 0.019,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 15.98,
+     "share_of_miner_incentive": 0.842
+    }
+   },
+   "new_uids_10d": {
+    "n": 9,
+    "earning": 2,
+    "earning_share": 0.222,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": 5.27,
+    "mean_eur_day": 1.17,
+    "share_of_miner_incentive": 0.155
+   },
+   "regs_last_7d": 9,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 6,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 16,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 11,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 10,
+    "uids": 23,
+    "coldkeys_earning": 1,
+    "coldkeys_earning_share": 0.1,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.06
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 2,
+    "share_of_miner_incentive": 0.095
+   },
+   "median_age_days_top20": 37.3
+  },
+  "79": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 7200,
+   "immunity_days": 1.0,
+   "burn_tao": 0.08327062,
+   "burn_eur": 11.8,
+   "alpha_price_tao": 0.002766,
+   "uids": 256,
+   "max_uids": 256,
+   "miners": 255,
+   "validators": 1,
+   "earning_miners": 247,
+   "miner_incentive_pool_eur_day": 1151.9,
+   "incentive_on_validator_uids": 0.0,
+   "incentive_on_owner_ck": 0.0,
+   "top1_share": 0.013,
+   "top10_share": 0.103,
+   "top20_share": 0.175,
+   "unique_coldkeys": 57,
+   "top1_ck_share": 0.189,
+   "top5_ck_share": 0.425,
+   "top_coldkeys": [
+    {
+     "uids": 43,
+     "share": 0.189,
+     "is_owner": false,
+     "rank": 1
+    },
+    {
+     "uids": 24,
+     "share": 0.088,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 22,
+     "share": 0.059,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 7,
+     "share": 0.048,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 6,
+     "share": 0.042,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 4.32,
+   "buckets": {
+    "0-3": {
+     "n": 140,
+     "earning": 132,
+     "earning_share": 0.943,
+     "median_eur_day_all": 3.73,
+     "median_eur_day_earning": 3.94,
+     "share_of_miner_incentive": 0.508
+    },
+    "3-7": {
+     "n": 61,
+     "earning": 61,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.44,
+     "median_eur_day_earning": 4.44,
+     "share_of_miner_incentive": 0.258
+    },
+    "7-10": {
+     "n": 23,
+     "earning": 23,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.6,
+     "median_eur_day_earning": 4.6,
+     "share_of_miner_incentive": 0.101
+    },
+    "10-14": {
+     "n": 16,
+     "earning": 16,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.94,
+     "median_eur_day_earning": 4.94,
+     "share_of_miner_incentive": 0.067
+    },
+    "14-30": {
+     "n": 14,
+     "earning": 14,
+     "earning_share": 1.0,
+     "median_eur_day_all": 4.89,
+     "median_eur_day_earning": 4.89,
+     "share_of_miner_incentive": 0.06
+    },
+    "30-999": {
+     "n": 1,
+     "earning": 1,
+     "earning_share": 1.0,
+     "median_eur_day_all": 7.0,
+     "median_eur_day_earning": 7.0,
+     "share_of_miner_incentive": 0.006
+    }
+   },
+   "new_uids_10d": {
+    "n": 224,
+    "earning": 216,
+    "earning_share": 0.964,
+    "median_eur_day_all": 4.17,
+    "median_eur_day_earning": 4.22,
+    "mean_eur_day": 4.46,
+    "share_of_miner_incentive": 0.867
+   },
+   "regs_last_7d": 201,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 204,
+     "survived": 0.554,
+     "earning_now": 0.544,
+     "reached_median": 0.265
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 191,
+     "survived": 0.335,
+     "earning_now": 0.33,
+     "reached_median": 0.183
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 210,
+     "survived": 0.176,
+     "earning_now": 0.171,
+     "reached_median": 0.119
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 34,
+    "uids": 88,
+    "coldkeys_earning": 32,
+    "coldkeys_earning_share": 0.941,
+    "median_eur_day_per_coldkey": 5.08,
+    "share_of_miner_incentive": 0.299
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 153,
+    "share_of_miner_incentive": 0.639
+   },
+   "median_age_days_top20": 2.4
+  },
+  "107": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 14400,
+   "immunity_days": 2.0,
+   "burn_tao": 0.99,
+   "burn_eur": 140.27,
+   "alpha_price_tao": 0.020058,
+   "uids": 100,
+   "max_uids": 100,
+   "miners": 90,
+   "validators": 10,
+   "earning_miners": 20,
+   "miner_incentive_pool_eur_day": 6778.8,
+   "incentive_on_validator_uids": 0.0,
+   "incentive_on_owner_ck": 0.0,
+   "top1_share": 0.8,
+   "top10_share": 0.942,
+   "top20_share": 1.0,
+   "unique_coldkeys": 84,
+   "top1_ck_share": 0.8,
+   "top5_ck_share": 0.88,
+   "top_coldkeys": [
+    {
+     "uids": 1,
+     "share": 0.8,
+     "is_owner": false,
+     "rank": 1
+    },
+    {
+     "uids": 1,
+     "share": 0.023,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 1,
+     "share": 0.021,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 2,
+     "share": 0.019,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 1,
+     "share": 0.017,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 64.09,
+   "buckets": {
+    "0-3": {
+     "n": 5,
+     "earning": 4,
+     "earning_share": 0.8,
+     "median_eur_day_all": 32.28,
+     "median_eur_day_earning": 34.03,
+     "share_of_miner_incentive": 0.022
+    },
+    "3-7": {
+     "n": 3,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "7-10": {
+     "n": 3,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "10-14": {
+     "n": 1,
+     "earning": 1,
+     "earning_share": 1.0,
+     "median_eur_day_all": 92.59,
+     "median_eur_day_earning": 92.59,
+     "share_of_miner_incentive": 0.014
+    },
+    "14-30": {
+     "n": 15,
+     "earning": 3,
+     "earning_share": 0.2,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 83.28,
+     "share_of_miner_incentive": 0.04
+    },
+    "30-999": {
+     "n": 63,
+     "earning": 12,
+     "earning_share": 0.19,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 71.17,
+     "share_of_miner_incentive": 0.925
+    }
+   },
+   "new_uids_10d": {
+    "n": 11,
+    "earning": 4,
+    "earning_share": 0.364,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": 34.03,
+    "mean_eur_day": 13.29,
+    "share_of_miner_incentive": 0.022
+   },
+   "regs_last_7d": 8,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 6,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 6,
+     "survived": 1.0,
+     "earning_now": 0.167,
+     "reached_median": 0.167
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 7,
+     "survived": 1.0,
+     "earning_now": 0.286,
+     "reached_median": 0.143
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 13,
+    "uids": 13,
+    "coldkeys_earning": 5,
+    "coldkeys_earning_share": 0.385,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.035
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 0,
+    "share_of_miner_incentive": 0.0
+   },
+   "median_age_days_top20": 47.9
+  },
+  "121": {
+   "block": 9673461,
+   "tempo": 360,
+   "immunity_blocks": 5000,
+   "immunity_days": 0.69,
+   "burn_tao": 0.0005,
+   "burn_eur": 0.07,
+   "alpha_price_tao": 0.003081,
+   "uids": 256,
+   "max_uids": 256,
+   "miners": 248,
+   "validators": 8,
+   "earning_miners": 1,
+   "miner_incentive_pool_eur_day": 642.6,
+   "incentive_on_validator_uids": 0.5,
+   "incentive_on_owner_ck": 0.5,
+   "top1_share": 1.0,
+   "top10_share": 1.0,
+   "top20_share": 1.0,
+   "unique_coldkeys": 158,
+   "top1_ck_share": 1.0,
+   "top5_ck_share": 1.0,
+   "top_coldkeys": [
+    {
+     "uids": 1,
+     "share": 1.0,
+     "is_owner": false,
+     "rank": 1
+    },
+    {
+     "uids": 20,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 2
+    },
+    {
+     "uids": 2,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 3
+    },
+    {
+     "uids": 1,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 4
+    },
+    {
+     "uids": 1,
+     "share": 0.0,
+     "is_owner": false,
+     "rank": 5
+    }
+   ],
+   "median_earning_miner_eur_day": 642.55,
+   "buckets": {
+    "0-3": {
+     "n": 4,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "3-7": {
+     "n": 8,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "7-10": {
+     "n": 23,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "10-14": {
+     "n": 47,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    },
+    "14-30": {
+     "n": 166,
+     "earning": 1,
+     "earning_share": 0.006,
+     "median_eur_day_all": 0.0,
+     "median_eur_day_earning": 642.55,
+     "share_of_miner_incentive": 1.0
+    },
+    "30-999": {
+     "n": 0,
+     "earning": 0,
+     "earning_share": null,
+     "median_eur_day_all": null,
+     "median_eur_day_earning": null,
+     "share_of_miner_incentive": 0.0
+    }
+   },
+   "new_uids_10d": {
+    "n": 35,
+    "earning": 0,
+    "earning_share": 0.0,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": null,
+    "mean_eur_day": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "regs_last_7d": 12,
+   "cohorts": {
+    "m3d": {
+     "days_ago": 4.1,
+     "n": 31,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m7d": {
+     "days_ago": 8.1,
+     "n": 52,
+     "survived": 1.0,
+     "earning_now": 0.0,
+     "reached_median": 0.0
+    },
+    "m14d": {
+     "days_ago": 15.1,
+     "n": 130,
+     "survived": 1.0,
+     "earning_now": 0.008,
+     "reached_median": 0.008
+    }
+   },
+   "new_coldkeys_since_m14d": {
+    "coldkeys": 40,
+    "uids": 72,
+    "coldkeys_earning": 0,
+    "coldkeys_earning_share": 0.0,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "rotating_hotkeys_known_ck": {
+    "n": 10,
+    "share_of_miner_incentive": 0.0
+   },
+   "median_age_days_top20": 20.3
+  }
+ },
+ "paid_pool": {
+  "12": {
+   "block": 9673551,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "miner_burned_frac": 0.9937,
+   "miner_incentive_total_eur_day": 1931.5,
+   "owner_ck_miner_incentive": 0.9937,
+   "paid_to_nonowner_miners_eur_day": 2.0,
+   "earning_nonowner_miners": 1,
+   "eur_day_min": 2.04,
+   "p25": 2.04,
+   "median": 2.04,
+   "p75": 2.04,
+   "max": 2.04
+  },
+  "46": {
+   "block": 9673551,
+   "reg_burn_tao": 0.1,
+   "reg_burn_eur": 14.17,
+   "miner_burned_frac": 0.0,
+   "miner_incentive_total_eur_day": 861.5,
+   "owner_ck_miner_incentive": 0,
+   "paid_to_nonowner_miners_eur_day": 861.5,
+   "earning_nonowner_miners": 11,
+   "eur_day_min": 0.82,
+   "p25": 1.5,
+   "median": 2.59,
+   "p75": 69.39,
+   "max": 380.68
+  },
+  "67": {
+   "block": 9673552,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "miner_burned_frac": 0.0048,
+   "miner_incentive_total_eur_day": 875.2,
+   "owner_ck_miner_incentive": 0,
+   "paid_to_nonowner_miners_eur_day": 875.2,
+   "earning_nonowner_miners": 207,
+   "eur_day_min": 4.23,
+   "p25": 4.23,
+   "median": 4.23,
+   "p75": 4.23,
+   "max": 4.23
+  },
+  "76": {
+   "block": 9673552,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "miner_burned_frac": 0.9302,
+   "miner_incentive_total_eur_day": 67.8,
+   "owner_ck_miner_incentive": 0,
+   "paid_to_nonowner_miners_eur_day": 67.8,
+   "earning_nonowner_miners": 8,
+   "eur_day_min": 0.06,
+   "p25": 0.13,
+   "median": 4.09,
+   "p75": 7.97,
+   "max": 24.15
+  },
+  "79": {
+   "block": 9673552,
+   "reg_burn_tao": 0.084406,
+   "reg_burn_eur": 11.96,
+   "miner_burned_frac": 0.0,
+   "miner_incentive_total_eur_day": 1150.0,
+   "owner_ck_miner_incentive": 0,
+   "paid_to_nonowner_miners_eur_day": 1150.0,
+   "earning_nonowner_miners": 246,
+   "eur_day_min": 0.02,
+   "p25": 3.39,
+   "median": 4.32,
+   "p75": 5.63,
+   "max": 14.96
+  },
+  "107": {
+   "block": 9673552,
+   "reg_burn_tao": 0.99,
+   "reg_burn_eur": 140.27,
+   "miner_burned_frac": 0.0,
+   "miner_incentive_total_eur_day": 6778.8,
+   "owner_ck_miner_incentive": 0,
+   "paid_to_nonowner_miners_eur_day": 6778.8,
+   "earning_nonowner_miners": 20,
+   "eur_day_min": 23.48,
+   "p25": 35.79,
+   "median": 60.72,
+   "p75": 102.83,
+   "max": 5423.73
+  },
+  "121": {
+   "block": 9673552,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "miner_burned_frac": 0.5108,
+   "miner_incentive_total_eur_day": 628.7,
+   "owner_ck_miner_incentive": 0,
+   "paid_to_nonowner_miners_eur_day": 628.7,
+   "earning_nonowner_miners": 1,
+   "eur_day_min": 628.71,
+   "p25": 628.71,
+   "median": 628.71,
+   "p75": 628.71,
+   "max": 628.71
+  }
+ },
+ "new_coldkey_survival": {
+  "12": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 9,
+    "still_registered": 9,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 4,
+    "still_registered": 3,
+    "survival": 0.75,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 4,
+    "earning": 0,
+    "earning_share": 0.0,
+    "median_eur_day": 0.0,
+    "mean_eur_day": 0.0,
+    "uids": 38
+   }
+  },
+  "46": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 3,
+    "still_registered": 3,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.333,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 1,
+    "still_registered": 1,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 3,
+    "earning": 3,
+    "earning_share": 1.0,
+    "median_eur_day": 127.82,
+    "mean_eur_day": 155.59,
+    "uids": 3
+   }
+  },
+  "67": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 14,
+    "still_registered": 1,
+    "survival": 0.071,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 23,
+    "still_registered": 10,
+    "survival": 0.435,
+    "earning_now_of_cohort": 0.304,
+    "median_eur_day_per_surviving_ck": 4.23
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 15,
+    "earning": 9,
+    "earning_share": 0.6,
+    "median_eur_day": 4.23,
+    "mean_eur_day": 3.95,
+    "uids": 31
+   }
+  },
+  "76": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 4,
+    "still_registered": 4,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 2,
+    "still_registered": 2,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 6,
+    "earning": 1,
+    "earning_share": 0.167,
+    "median_eur_day": 0.0,
+    "mean_eur_day": 0.68,
+    "uids": 8
+   }
+  },
+  "79": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 12,
+    "still_registered": 7,
+    "survival": 0.583,
+    "earning_now_of_cohort": 0.583,
+    "median_eur_day_per_surviving_ck": 7.04
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 25,
+    "still_registered": 21,
+    "survival": 0.84,
+    "earning_now_of_cohort": 0.8,
+    "median_eur_day_per_surviving_ck": 4.94
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 34,
+    "earning": 32,
+    "earning_share": 0.941,
+    "median_eur_day": 5.08,
+    "mean_eur_day": 10.13,
+    "uids": 88
+   }
+  },
+  "107": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 6,
+    "still_registered": 5,
+    "survival": 0.833,
+    "earning_now_of_cohort": 0.167,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 6,
+    "still_registered": 6,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 11,
+    "earning": 4,
+    "earning_share": 0.364,
+    "median_eur_day": 0.0,
+    "mean_eur_day": 13.29,
+    "uids": 11
+   }
+  },
+  "121": {
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_new_coldkeys": 29,
+    "still_registered": 29,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_new_coldkeys": 10,
+    "still_registered": 10,
+    "survival": 1.0,
+    "earning_now_of_cohort": 0.0,
+    "median_eur_day_per_surviving_ck": 0.0
+   },
+   "fresh_new_coldkeys_now_lt10d": {
+    "n": 13,
+    "earning": 0,
+    "earning_share": 0.0,
+    "median_eur_day": 0.0,
+    "mean_eur_day": 0.0,
+    "uids": 32
+   }
+  }
+ },
+ "uid_slot_replacement": {
+  "67": {
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_uids": 206,
+    "gone": 39,
+    "uid_slot_refilled_same_coldkey": 0,
+    "uid_slot_refilled_other_coldkey": 39,
+    "unclassified": 0
+   },
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_uids": 203,
+    "gone": 77,
+    "uid_slot_refilled_same_coldkey": 0,
+    "uid_slot_refilled_other_coldkey": 77,
+    "unclassified": 0
+   }
+  },
+  "79": {
+   "m3d": {
+    "days_ago": 4.1,
+    "cohort_uids": 204,
+    "gone": 92,
+    "uid_slot_refilled_same_coldkey": 0,
+    "uid_slot_refilled_other_coldkey": 92,
+    "unclassified": 0
+   },
+   "m7d": {
+    "days_ago": 8.1,
+    "cohort_uids": 191,
+    "gone": 128,
+    "uid_slot_refilled_same_coldkey": 3,
+    "uid_slot_refilled_other_coldkey": 125,
+    "unclassified": 0
+   }
+  }
+ },
+ "time_average_14d_by_uid_age": {
+  "79": {
+   "0-3": {
+    "n": 140,
+    "earning_any": 131,
+    "median_timeavg_eur_day": 3.4,
+    "mean_timeavg_eur_day": 3.51
+   },
+   "3-7": {
+    "n": 62,
+    "earning_any": 62,
+    "median_timeavg_eur_day": 4.66,
+    "mean_timeavg_eur_day": 4.76
+   },
+   "7-14": {
+    "n": 38,
+    "earning_any": 38,
+    "median_timeavg_eur_day": 5.4,
+    "mean_timeavg_eur_day": 5.59
+   },
+   "14-30": {
+    "n": 14,
+    "earning_any": 14,
+    "median_timeavg_eur_day": 4.87,
+    "mean_timeavg_eur_day": 5.03
+   },
+   "30-999": {
+    "n": 1,
+    "earning_any": 1,
+    "median_timeavg_eur_day": 6.02,
+    "mean_timeavg_eur_day": 6.02
+   },
+   "coldkey_new_since_-15d": {
+    "n": 34,
+    "earning": 32,
+    "median_timeavg_eur_day": 5.2,
+    "mean_timeavg_eur_day": 10.39,
+    "share": 0.328
+   },
+   "coldkey_known": {
+    "n": 23,
+    "earning": 23,
+    "median_timeavg_eur_day": 18.92,
+    "mean_timeavg_eur_day": 31.41
+   }
+  },
+  "67": {
+   "0-3": {
+    "n": 71,
+    "earning_any": 40,
+    "median_timeavg_eur_day": 2.11,
+    "mean_timeavg_eur_day": 1.74
+   },
+   "3-7": {
+    "n": 146,
+    "earning_any": 142,
+    "median_timeavg_eur_day": 1.99,
+    "mean_timeavg_eur_day": 2.8
+   },
+   "7-14": {
+    "n": 30,
+    "earning_any": 30,
+    "median_timeavg_eur_day": 2.76,
+    "mean_timeavg_eur_day": 3.8
+   },
+   "14-30": {
+    "n": 1,
+    "earning_any": 1,
+    "median_timeavg_eur_day": 2.31,
+    "mean_timeavg_eur_day": 2.31
+   },
+   "30-999": {
+    "n": 0,
+    "earning_any": 0,
+    "median_timeavg_eur_day": null,
+    "mean_timeavg_eur_day": null
+   },
+   "coldkey_new_since_-15d": {
+    "n": 15,
+    "earning": 11,
+    "median_timeavg_eur_day": 1.54,
+    "mean_timeavg_eur_day": 2.18,
+    "share": 0.051
+   },
+   "coldkey_known": {
+    "n": 20,
+    "earning": 20,
+    "median_timeavg_eur_day": 15.82,
+    "mean_timeavg_eur_day": 30.79
+   }
+  },
+  "46": {
+   "0-3": {
+    "n": 3,
+    "earning_any": 3,
+    "median_timeavg_eur_day": 127.82,
+    "mean_timeavg_eur_day": 155.59
+   },
+   "3-7": {
+    "n": 0,
+    "earning_any": 0,
+    "median_timeavg_eur_day": null,
+    "mean_timeavg_eur_day": null
+   },
+   "7-14": {
+    "n": 10,
+    "earning_any": 10,
+    "median_timeavg_eur_day": 18.93,
+    "mean_timeavg_eur_day": 19.59
+   },
+   "14-30": {
+    "n": 2,
+    "earning_any": 2,
+    "median_timeavg_eur_day": 28.05,
+    "mean_timeavg_eur_day": 28.05
+   },
+   "30-999": {
+    "n": 240,
+    "earning_any": 7,
+    "median_timeavg_eur_day": 0.0,
+    "mean_timeavg_eur_day": 0.7
+   },
+   "coldkey_new_since_-15d": {
+    "n": 6,
+    "earning": 6,
+    "median_timeavg_eur_day": 100.46,
+    "mean_timeavg_eur_day": 115.02,
+    "share": 0.778
+   },
+   "coldkey_known": {
+    "n": 143,
+    "earning": 7,
+    "median_timeavg_eur_day": 0.0,
+    "mean_timeavg_eur_day": 1.37
+   }
+  }
+ },
+ "first_days_of_life": {
+  "79": {
+   "first_3d_of_life": {
+    "young_uids_n": 109,
+    "young_median_eur_day": 4.0,
+    "young_earning_share": 1.0,
+    "older_uids_n": 76,
+    "older_median_same_window_eur_day": 4.67
+   },
+   "first_5d_of_life": {
+    "young_uids_n": 136,
+    "young_median_eur_day": 4.24,
+    "young_earning_share": 1.0,
+    "older_uids_n": 52,
+    "older_median_same_window_eur_day": 5.38
+   },
+   "first_7d_of_life": {
+    "young_uids_n": 144,
+    "young_median_eur_day": 4.43,
+    "young_earning_share": 1.0,
+    "older_uids_n": 45,
+    "older_median_same_window_eur_day": 5.38
+   }
+  },
+  "67": {
+   "first_3d_of_life": {
+    "young_uids_n": 53,
+    "young_median_eur_day": 2.11,
+    "young_earning_share": 0.868,
+    "older_uids_n": 152,
+    "older_median_same_window_eur_day": 0.67
+   },
+   "first_5d_of_life": {
+    "young_uids_n": 128,
+    "young_median_eur_day": 2.1,
+    "young_earning_share": 0.953,
+    "older_uids_n": 77,
+    "older_median_same_window_eur_day": 1.23
+   },
+   "first_7d_of_life": {
+    "young_uids_n": 184,
+    "young_median_eur_day": 2.1,
+    "young_earning_share": 0.978,
+    "older_uids_n": 21,
+    "older_median_same_window_eur_day": 2.01
+   }
+  },
+  "46": {
+   "first_3d_of_life": {
+    "young_uids_n": 0,
+    "young_median_eur_day": null,
+    "young_earning_share": null,
+    "older_uids_n": 11,
+    "older_median_same_window_eur_day": 48.88
+   },
+   "first_5d_of_life": {
+    "young_uids_n": 0,
+    "young_median_eur_day": null,
+    "young_earning_share": null,
+    "older_uids_n": 11,
+    "older_median_same_window_eur_day": 42.82
+   },
+   "first_7d_of_life": {
+    "young_uids_n": 0,
+    "young_median_eur_day": null,
+    "young_earning_share": null,
+    "older_uids_n": 11,
+    "older_median_same_window_eur_day": 31.55
+   }
+  }
+ },
+ "sn107_time_average_14d": {
+  "all_current_miners": {
+   "n": 90,
+   "paid_ever": 46,
+   "median_avg_eur_day": 0.44,
+   "mean_avg_eur_day": 81.89,
+   "p75": 23.93,
+   "share_of_pool": 1.0
+  },
+  "age_0-7d_now": {
+   "n": 8,
+   "paid_ever": 7,
+   "median_avg_eur_day": 33.27,
+   "mean_avg_eur_day": 102.78,
+   "p75": 48.17,
+   "share_of_pool": 0.112
+  },
+  "age_7-14d_now": {
+   "n": 4,
+   "paid_ever": 3,
+   "median_avg_eur_day": 14.26,
+   "mean_avg_eur_day": 51.94,
+   "p75": 27.6,
+   "share_of_pool": 0.028
+  },
+  "age_14-30d_now": {
+   "n": 15,
+   "paid_ever": 6,
+   "median_avg_eur_day": 0.0,
+   "mean_avg_eur_day": 109.34,
+   "p75": 0.91,
+   "share_of_pool": 0.223
+  },
+  "age_30-999d_now": {
+   "n": 63,
+   "paid_ever": 30,
+   "median_avg_eur_day": 0.0,
+   "mean_avg_eur_day": 74.6,
+   "p75": 19.0,
+   "share_of_pool": 0.638
+  },
+  "winner_samples_by_coldkey_57_samples": [
+   {
+    "coldkey_rank": 1,
+    "samples_won": 14
+   },
+   {
+    "coldkey_rank": 2,
+    "samples_won": 10
+   },
+   {
+    "coldkey_rank": 3,
+    "samples_won": 9
+   },
+   {
+    "coldkey_rank": 4,
+    "samples_won": 8
+   },
+   {
+    "coldkey_rank": 5,
+    "samples_won": 6
+   },
+   {
+    "coldkey_rank": 6,
+    "samples_won": 3
+   },
+   {
+    "coldkey_rank": 7,
+    "samples_won": 2
+   },
+   {
+    "coldkey_rank": 8,
+    "samples_won": 1
+   },
+   {
+    "coldkey_rank": 9,
+    "samples_won": 1
+   },
+   {
+    "coldkey_rank": 10,
+    "samples_won": 1
+   },
+   {
+    "coldkey_rank": 11,
+    "samples_won": 1
+   },
+   {
+    "coldkey_rank": 12,
+    "samples_won": 1
+   }
+  ],
+  "currently_registered_miners_paid_in_any_sample": 46,
+  "coldkey_top5_share_of_pool_avg14d": 0.651,
+  "coldkey_top10_share": 0.871,
+  "paid_by_age_uid_list": [
+   {
+    "uid_age_days": 2.1,
+    "avg_eur_day_14d": 48.5,
+    "fraction_samples_paid": 0.89
+   },
+   {
+    "uid_age_days": 2.1,
+    "avg_eur_day_14d": 41.3,
+    "fraction_samples_paid": 0.89
+   },
+   {
+    "uid_age_days": 2.1,
+    "avg_eur_day_14d": 634.1,
+    "fraction_samples_paid": 0.78
+   },
+   {
+    "uid_age_days": 2.1,
+    "avg_eur_day_14d": 48.2,
+    "fraction_samples_paid": 0.89
+   },
+   {
+    "uid_age_days": 5.4,
+    "avg_eur_day_14d": 1.5,
+    "fraction_samples_paid": 0.05
+   },
+   {
+    "uid_age_days": 6.2,
+    "avg_eur_day_14d": 23.5,
+    "fraction_samples_paid": 0.68
+   },
+   {
+    "uid_age_days": 6.4,
+    "avg_eur_day_14d": 25.2,
+    "fraction_samples_paid": 0.77
+   },
+   {
+    "uid_age_days": 8.3,
+    "avg_eur_day_14d": 27.6,
+    "fraction_samples_paid": 0.76
+   },
+   {
+    "uid_age_days": 8.6,
+    "avg_eur_day_14d": 0.9,
+    "fraction_samples_paid": 0.03
+   },
+   {
+    "uid_age_days": 14.0,
+    "avg_eur_day_14d": 179.2,
+    "fraction_samples_paid": 0.88
+   },
+   {
+    "uid_age_days": 15.6,
+    "avg_eur_day_14d": 174.3,
+    "fraction_samples_paid": 0.96
+   },
+   {
+    "uid_age_days": 17.5,
+    "avg_eur_day_14d": 157.1,
+    "fraction_samples_paid": 0.86
+   },
+   {
+    "uid_age_days": 18.9,
+    "avg_eur_day_14d": 0.9,
+    "fraction_samples_paid": 0.04
+   },
+   {
+    "uid_age_days": 20.6,
+    "avg_eur_day_14d": 10.3,
+    "fraction_samples_paid": 0.35
+   },
+   {
+    "uid_age_days": 24.9,
+    "avg_eur_day_14d": 1297.0,
+    "fraction_samples_paid": 0.79
+   },
+   {
+    "uid_age_days": 25.0,
+    "avg_eur_day_14d": 0.5,
+    "fraction_samples_paid": 0.02
+   },
+   {
+    "uid_age_days": 33.2,
+    "avg_eur_day_14d": 634.3,
+    "fraction_samples_paid": 0.75
+   },
+   {
+    "uid_age_days": 35.6,
+    "avg_eur_day_14d": 1.1,
+    "fraction_samples_paid": 0.04
+   },
+   {
+    "uid_age_days": 36.5,
+    "avg_eur_day_14d": 19.5,
+    "fraction_samples_paid": 0.4
+   },
+   {
+    "uid_age_days": 42.2,
+    "avg_eur_day_14d": 1.8,
+    "fraction_samples_paid": 0.07
+   },
+   {
+    "uid_age_days": 42.4,
+    "avg_eur_day_14d": 2.0,
+    "fraction_samples_paid": 0.07
+   },
+   {
+    "uid_age_days": 45.9,
+    "avg_eur_day_14d": 317.9,
+    "fraction_samples_paid": 0.39
+   },
+   {
+    "uid_age_days": 49.4,
+    "avg_eur_day_14d": 1.2,
+    "fraction_samples_paid": 0.05
+   },
+   {
+    "uid_age_days": 49.8,
+    "avg_eur_day_14d": 16.3,
+    "fraction_samples_paid": 0.49
+   },
+   {
+    "uid_age_days": 50.9,
+    "avg_eur_day_14d": 1017.4,
+    "fraction_samples_paid": 0.81
+   },
+   {
+    "uid_age_days": 51.0,
+    "avg_eur_day_14d": 159.9,
+    "fraction_samples_paid": 0.91
+   },
+   {
+    "uid_age_days": 51.1,
+    "avg_eur_day_14d": 90.4,
+    "fraction_samples_paid": 0.98
+   },
+   {
+    "uid_age_days": 51.2,
+    "avg_eur_day_14d": 22.9,
+    "fraction_samples_paid": 0.4
+   },
+   {
+    "uid_age_days": 52.2,
+    "avg_eur_day_14d": 115.7,
+    "fraction_samples_paid": 0.21
+   },
+   {
+    "uid_age_days": 56.0,
+    "avg_eur_day_14d": 58.8,
+    "fraction_samples_paid": 0.6
+   },
+   {
+    "uid_age_days": 56.7,
+    "avg_eur_day_14d": 60.4,
+    "fraction_samples_paid": 0.89
+   },
+   {
+    "uid_age_days": 58.1,
+    "avg_eur_day_14d": 4.1,
+    "fraction_samples_paid": 0.07
+   },
+   {
+    "uid_age_days": 59.1,
+    "avg_eur_day_14d": 0.4,
+    "fraction_samples_paid": 0.02
+   },
+   {
+    "uid_age_days": 64.1,
+    "avg_eur_day_14d": 818.5,
+    "fraction_samples_paid": 0.72
+   },
+   {
+    "uid_age_days": 64.2,
+    "avg_eur_day_14d": 23.9,
+    "fraction_samples_paid": 0.42
+   },
+   {
+    "uid_age_days": 64.2,
+    "avg_eur_day_14d": 25.2,
+    "fraction_samples_paid": 0.42
+   },
+   {
+    "uid_age_days": 65.7,
+    "avg_eur_day_14d": 5.7,
+    "fraction_samples_paid": 0.09
+   },
+   {
+    "uid_age_days": 65.8,
+    "avg_eur_day_14d": 1.3,
+    "fraction_samples_paid": 0.04
+   },
+   {
+    "uid_age_days": 66.5,
+    "avg_eur_day_14d": 19.0,
+    "fraction_samples_paid": 0.35
+   },
+   {
+    "uid_age_days": 67.0,
+    "avg_eur_day_14d": 1.0,
+    "fraction_samples_paid": 0.04
+   },
+   {
+    "uid_age_days": 69.3,
+    "avg_eur_day_14d": 2.7,
+    "fraction_samples_paid": 0.11
+   },
+   {
+    "uid_age_days": 69.4,
+    "avg_eur_day_14d": 4.7,
+    "fraction_samples_paid": 0.18
+   },
+   {
+    "uid_age_days": 74.2,
+    "avg_eur_day_14d": 15.4,
+    "fraction_samples_paid": 0.46
+   },
+   {
+    "uid_age_days": 75.0,
+    "avg_eur_day_14d": 917.1,
+    "fraction_samples_paid": 0.81
+   },
+   {
+    "uid_age_days": 77.5,
+    "avg_eur_day_14d": 256.9,
+    "fraction_samples_paid": 0.89
+   },
+   {
+    "uid_age_days": 79.6,
+    "avg_eur_day_14d": 83.9,
+    "fraction_samples_paid": 0.93
+   }
+  ]
+ },
+ "taostats_crosscheck": {
+  "price": {
+   "timestamp": "2026-12-07T23:38:03.804Z",
+   "price": "153.64"
+  },
+  "metrics": {
+   "12": {
+    "neuron_registration_cost": "500000",
+    "miner_share": "0.41000228885328450449",
+    "alpha_price": null,
+    "active_keys": 64,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "0"
+   },
+   "46": {
+    "neuron_registration_cost": "100000000",
+    "miner_share": "0.41000228885328450449",
+    "alpha_price": null,
+    "active_keys": 256,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "114765"
+   },
+   "67": {
+    "neuron_registration_cost": "500000",
+    "miner_share": "0.41000228885328450449",
+    "alpha_price": null,
+    "active_keys": 256,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "121638"
+   },
+   "76": {
+    "neuron_registration_cost": "500000",
+    "miner_share": "0.33000457770656900894",
+    "alpha_price": null,
+    "active_keys": 256,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "7"
+   },
+   "79": {
+    "neuron_registration_cost": "86046668",
+    "miner_share": "0.41000228885328450449",
+    "alpha_price": null,
+    "active_keys": 256,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "327239"
+   },
+   "107": {
+    "neuron_registration_cost": "990000000",
+    "miner_share": "0.41000228885328450449",
+    "alpha_price": null,
+    "active_keys": 100,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "5302748"
+   },
+   "121": {
+    "neuron_registration_cost": "500000",
+    "miner_share": "0.41000228885328450449",
+    "alpha_price": null,
+    "active_keys": 256,
+    "max_neurons": null,
+    "immunity_period": null,
+    "emission": "37514"
+   }
+  }
+ },
+ "baseline_refresh_2026-12-07": {
+  "12": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673551,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "immunity_days": 0.2,
+   "miner_burned_frac": 0.9937,
+   "paid_to_nonowner_miners_eur_day": 2.0,
+   "top10_share_incentive": 1.0,
+   "top20_share_incentive": 1.0,
+   "top1_coldkey_share": 0.999,
+   "top5_coldkey_share": 1.0,
+   "new_uids_10d": {
+    "n": 35,
+    "earning": 0,
+    "earning_share": 0.0,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": null,
+    "mean_eur_day": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "new_coldkeys": {
+    "coldkeys": 12,
+    "uids": 47,
+    "coldkeys_earning": 0,
+    "coldkeys_earning_share": 0.0,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 9,
+     "still_registered": 9,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 4,
+     "still_registered": 3,
+     "survival": 0.75,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 4,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day": 0.0,
+     "mean_eur_day": 0.0,
+     "uids": 38
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "RED FLAG",
+   "evidence": "99.4% do incentivo dos miners na coldkey do dono e queimado; pagos a nao-dono EUR2/dia.",
+   "report": "ranking-2026-12-08.md"
+  },
+  "46": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673551,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.1,
+   "reg_burn_eur": 14.17,
+   "immunity_days": 1.5,
+   "miner_burned_frac": 0.0,
+   "paid_to_nonowner_miners_eur_day": 861.5,
+   "top10_share_incentive": 0.999,
+   "top20_share_incentive": 1.0,
+   "top1_coldkey_share": 0.442,
+   "top5_coldkey_share": 0.987,
+   "new_uids_10d": {
+    "n": 3,
+    "earning": 3,
+    "earning_share": 1.0,
+    "median_eur_day_all": 127.82,
+    "median_eur_day_earning": 127.82,
+    "mean_eur_day": 155.59,
+    "share_of_miner_incentive": 0.542
+   },
+   "new_coldkeys": {
+    "coldkeys": 6,
+    "uids": 14,
+    "coldkeys_earning": 4,
+    "coldkeys_earning_share": 0.667,
+    "median_eur_day_per_coldkey": 35.1,
+    "share_of_miner_incentive": 0.543
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 3,
+     "still_registered": 3,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.333,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 1,
+     "still_registered": 1,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 3,
+     "earning": 3,
+     "earning_share": 1.0,
+     "median_eur_day": 127.82,
+     "mean_eur_day": 155.59,
+     "uids": 3
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "WATCH / TOO EARLY",
+   "evidence": "Pagamentos a miners so ha <12h; 3 miners <1d com 54% do incentivo; Phala ~EUR41/mes; margem depende de trafego.",
+   "report": "ranking-2026-12-08.md"
+  },
+  "67": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673552,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "immunity_days": 2.0,
+   "miner_burned_frac": 0.0048,
+   "paid_to_nonowner_miners_eur_day": 875.2,
+   "top10_share_incentive": 0.048,
+   "top20_share_incentive": 0.097,
+   "top1_coldkey_share": 0.386,
+   "top5_coldkey_share": 0.647,
+   "new_uids_10d": {
+    "n": 236,
+    "earning": 195,
+    "earning_share": 0.826,
+    "median_eur_day_all": 4.23,
+    "median_eur_day_earning": 4.23,
+    "mean_eur_day": 3.49,
+    "share_of_miner_incentive": 0.942
+   },
+   "new_coldkeys": {
+    "coldkeys": 15,
+    "uids": 31,
+    "coldkeys_earning": 9,
+    "coldkeys_earning_share": 0.6,
+    "median_eur_day_per_coldkey": 4.23,
+    "share_of_miner_incentive": 0.068
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 14,
+     "still_registered": 1,
+     "survival": 0.071,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 23,
+     "still_registered": 10,
+     "survival": 0.435,
+     "earning_now_of_cohort": 0.304,
+     "median_eur_day_per_surviving_ck": 4.23
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 15,
+     "earning": 9,
+     "earning_share": 0.6,
+     "median_eur_day": 4.23,
+     "mean_eur_day": 3.95,
+     "uids": 31
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "RED FLAG",
+   "evidence": "Partilha igual por hotkey em batches falhados; 1 coldkey 90 UIDs 38.6%; coldkeys novas 5-7% incentivo; sobrevivencia coldkey nova 7% a ~8d.",
+   "report": "ranking-2026-12-08.md"
+  },
+  "76": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673552,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "immunity_days": 0.69,
+   "miner_burned_frac": 0.9302,
+   "paid_to_nonowner_miners_eur_day": 67.8,
+   "top10_share_incentive": 1.0,
+   "top20_share_incentive": 1.0,
+   "top1_coldkey_share": 0.356,
+   "top5_coldkey_share": 0.985,
+   "new_uids_10d": {
+    "n": 9,
+    "earning": 2,
+    "earning_share": 0.222,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": 5.27,
+    "mean_eur_day": 1.17,
+    "share_of_miner_incentive": 0.155
+   },
+   "new_coldkeys": {
+    "coldkeys": 10,
+    "uids": 23,
+    "coldkeys_earning": 1,
+    "coldkeys_earning_share": 0.1,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.06
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 4,
+     "still_registered": 4,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 2,
+     "still_registered": 2,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 6,
+     "earning": 1,
+     "earning_share": 0.167,
+     "median_eur_day": 0.0,
+     "mean_eur_day": 0.68,
+     "uids": 8
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "RED FLAG",
+   "evidence": "93% do incentivo dos miners queimado; admissao por qualificacao do operador; novos mediana 0.",
+   "report": "ranking-2026-12-08.md"
+  },
+  "79": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673552,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.084406,
+   "reg_burn_eur": 11.96,
+   "immunity_days": 1.0,
+   "miner_burned_frac": 0.0,
+   "paid_to_nonowner_miners_eur_day": 1150.0,
+   "top10_share_incentive": 0.103,
+   "top20_share_incentive": 0.175,
+   "top1_coldkey_share": 0.189,
+   "top5_coldkey_share": 0.425,
+   "new_uids_10d": {
+    "n": 224,
+    "earning": 216,
+    "earning_share": 0.964,
+    "median_eur_day_all": 4.17,
+    "median_eur_day_earning": 4.22,
+    "mean_eur_day": 4.46,
+    "share_of_miner_incentive": 0.867
+   },
+   "new_coldkeys": {
+    "coldkeys": 34,
+    "uids": 88,
+    "coldkeys_earning": 32,
+    "coldkeys_earning_share": 0.941,
+    "median_eur_day_per_coldkey": 5.08,
+    "share_of_miner_incentive": 0.299
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 12,
+     "still_registered": 7,
+     "survival": 0.583,
+     "earning_now_of_cohort": 0.583,
+     "median_eur_day_per_surviving_ck": 7.04
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 25,
+     "still_registered": 21,
+     "survival": 0.84,
+     "earning_now_of_cohort": 0.8,
+     "median_eur_day_per_surviving_ck": 4.94
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 34,
+     "earning": 32,
+     "earning_share": 0.941,
+     "median_eur_day": 5.08,
+     "mean_eur_day": 10.13,
+     "uids": 88
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "CONDITIONAL",
+   "evidence": "Novo ganha ~15-20% menos que UIDs antigos nos primeiros dias; coldkeys conhecidas 70% do incentivo; sobrevivencia coldkey nova 58% a ~8d. Precisa estrategia testada.",
+   "report": "ranking-2026-12-08.md"
+  },
+  "107": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673552,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.99,
+   "reg_burn_eur": 140.27,
+   "immunity_days": 2.0,
+   "miner_burned_frac": 0.0,
+   "paid_to_nonowner_miners_eur_day": 6778.8,
+   "top10_share_incentive": 0.942,
+   "top20_share_incentive": 1.0,
+   "top1_coldkey_share": 0.8,
+   "top5_coldkey_share": 0.88,
+   "new_uids_10d": {
+    "n": 11,
+    "earning": 4,
+    "earning_share": 0.364,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": 34.03,
+    "mean_eur_day": 13.29,
+    "share_of_miner_incentive": 0.022
+   },
+   "new_coldkeys": {
+    "coldkeys": 13,
+    "uids": 13,
+    "coldkeys_earning": 5,
+    "coldkeys_earning_share": 0.385,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.035
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 6,
+     "still_registered": 5,
+     "survival": 0.833,
+     "earning_now_of_cohort": 0.167,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 6,
+     "still_registered": 6,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 11,
+     "earning": 4,
+     "earning_share": 0.364,
+     "median_eur_day": 0.0,
+     "mean_eur_day": 13.29,
+     "uids": 11
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "NOT FOR SMALL BUDGET (winner-heavy)",
+   "evidence": "Vencedor da ronda 80%; registo EUR140; mediana novos snapshot 0; media 14d de miners <7d EUR33/dia enviesada.",
+   "report": "ranking-2026-12-08.md"
+  },
+  "121": {
+   "collected_local": "2026-12-07 23:18-23:47 WET",
+   "block": 9673552,
+   "tao_eur": 141.69,
+   "tao_usd": 154.01,
+   "reg_burn_tao": 0.0005,
+   "reg_burn_eur": 0.07,
+   "immunity_days": 0.69,
+   "miner_burned_frac": 0.5108,
+   "paid_to_nonowner_miners_eur_day": 628.7,
+   "top10_share_incentive": 1.0,
+   "top20_share_incentive": 1.0,
+   "top1_coldkey_share": 1.0,
+   "top5_coldkey_share": 1.0,
+   "new_uids_10d": {
+    "n": 35,
+    "earning": 0,
+    "earning_share": 0.0,
+    "median_eur_day_all": 0.0,
+    "median_eur_day_earning": null,
+    "mean_eur_day": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "new_coldkeys": {
+    "coldkeys": 40,
+    "uids": 72,
+    "coldkeys_earning": 0,
+    "coldkeys_earning_share": 0.0,
+    "median_eur_day_per_coldkey": 0.0,
+    "share_of_miner_incentive": 0.0
+   },
+   "new_coldkey_survival": {
+    "m7d": {
+     "days_ago": 8.1,
+     "cohort_new_coldkeys": 29,
+     "still_registered": 29,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "m3d": {
+     "days_ago": 4.1,
+     "cohort_new_coldkeys": 10,
+     "still_registered": 10,
+     "survival": 1.0,
+     "earning_now_of_cohort": 0.0,
+     "median_eur_day_per_surviving_ck": 0.0
+    },
+    "fresh_new_coldkeys_now_lt10d": {
+     "n": 13,
+     "earning": 0,
+     "earning_share": 0.0,
+     "median_eur_day": 0.0,
+     "mean_eur_day": 0.0,
+     "uids": 32
+    }
+   },
+   "method_note": "Incentive vector only (emission field includes validator dividends, e.g. SN46 ~EUR366/day).",
+   "verdict": "RED FLAG",
+   "evidence": "Winner-takes-all 50% + 50% burn; taxa 0.05 TAO/submissao; 1 miner ganha; novos 0.",
+   "report": "ranking-2026-12-08.md"
+  }
+ }
+}

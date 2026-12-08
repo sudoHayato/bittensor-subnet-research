@@ -55,3 +55,5 @@ Notas sobre a API Taostats v1 (caminhos, unidades em RAO, rate limit): [research
 ## Resultados principais (2026-12-06/07)
 
 Ver [subnet-analyses/ranking-2026-12-06.md](subnet-analyses/ranking-2026-12-06.md). Em resumo: nenhuma subnet garante lucro consistente a um mineiro novo; SN79, SN24 e SN50 servem no máximo como teste barato; SN13 e várias outras são RED FLAG por moats, concentração ou custos escondidos.
+
+Atualização (2026-12-07): [subnet-analyses/ranking-2026-12-08.md](subnet-analyses/ranking-2026-12-08.md). Ordem das candidatas: 1 SN79 CONDICIONAL; 2 SN46 OBSERVAR / cedo demais; 3 SN107 não para orçamento pequeno (winner-heavy); 4 SN67, 5 SN76, 6 SN121 e 7 SN12 RED FLAG.
