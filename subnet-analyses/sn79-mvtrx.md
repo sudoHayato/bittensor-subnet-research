@@ -1,6 +1,6 @@
 # SN79 MVTRX
 
-**Estado (2026-12-06/07): CONDICIONAL (teste barato, só com estratégia de trading com edge)**
+**Estado (2026-12-06/07): CONDICIONAL (teste barato, só com estratégia de trading com edge). Refresh 2026-12-07: mantém-se CONDICIONAL, nº 1 no [ranking de 2026-12-08](ranking-2026-12-08.md).**
 
 ## Links oficiais
 - GitHub: https://github.com/taos-im/sn-79
@@ -21,6 +21,22 @@
 | Coldkeys novas (ausentes há 14d): nº / quota emissão | 29 / 36% |
 | Hotkeys recentes de coldkeys conhecidas: nº / quota emissão | 147 / 57% |
 | Coorte coldkeys novas @-7d: sobrevive / ganha / chega à mediana | 67% / 67% / 33% |
+
+## Refresh 2026-12-07 (chain ~23:20–23:45 Lisboa, TAO = €141,69; vetor de incentivo)
+| Métrica | Valor |
+| --- | --- |
+| Custo de registo | 0,0739–0,0860 TAO (€10,47–12,19), oscila |
+| Imunidade | 1,0 d |
+| Top10 / top20 (UIDs, incentivo dos miners) | 10,3% / 17,5% |
+| Maior coldkey: UIDs / share | 43 / 18,9% |
+| Coldkeys conhecidas (presentes a −15 d) / coldkeys novas | 70,1% / 29,9% do incentivo |
+| Rotação (hotkeys novas de coldkeys conhecidas) | 63,9% do incentivo |
+| Sobrevivência coorte <7 d a −8,1 d: hotkey / coldkey nova | 33,5% / **58% (7/12)** (84% na coorte a −4,1 d) |
+| Média temporal 14 d por idade do UID | 0–3 d €3,40; 3–7 d €4,66; 7–14 d €5,40; 14–30 d €4,87/dia |
+| Primeiros dias de vida de um UID | primeiros 3 d €4,00 vs mais antigos €4,67 (~15–20% menos, não zero) |
+| Por coldkey (média 14 d) | novas mediana €5,20/dia; conhecidas mediana €18,92/dia (~2,6 UIDs cada) |
+
+Repo oficial: commit "20261207 - 0.6.9 final" (07/12). O moat não é de dados históricos (janela móvel de ~3 h simuladas, capital inicial igual); é de **escala/rotação** (grupos com muitas keys e estratégias afinadas). Líquido estimado conservador: caso base ≈ +€60 a +€80/mês; pessimista ≈ +€15; pode ser negativo se o desregisto de independentes for mais rápido do que a coorte de coldkeys novas indica. VPS: Hetzner CX33 €8,49 + IPv4 €0,50 = €8,99/mês sem IVA (stock limitado); CPX32 €30–36.
 
 ## Hardware / requisitos (fonte oficial)
 - min_compute.yml miner: 4 cores, 4 GB RAM, 100 GB disk, no GPU  
