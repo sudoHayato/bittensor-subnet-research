@@ -1,6 +1,6 @@
 # SN107 Minos
 
-**Estado (2026-12-07): NÃO para orçamento pequeno / winner-heavy (nº 3 no [ranking de 2026-12-08](ranking-2026-12-08.md))**
+**Estado (2026-12-08, análise profunda): RED FLAG** — ver [ranking profundo de 2026-12-08](ranking-deep-2026-12-08.md). Antes: Estado (2026-12-07): NÃO para orçamento pequeno / winner-heavy (nº 3 no [ranking de 2026-12-08](ranking-2026-12-08.md))
 
 ## Links oficiais
 - Repo: https://github.com/minos-protocol/minos_subnet (último push 29/11/2026)
@@ -44,3 +44,39 @@ Ver [discord-notes/notes.md](../discord-notes/notes.md). Alegação de que miner
 
 ---
 Dados: [`data/ranking_2026-12-08_derived.json`](../data/ranking_2026-12-08_derived.json), [`data/baseline-2026-12-06.json`](../data/baseline-2026-12-06.json). Ganhos são brutos (sem slippage, VPS, APIs). Não é aconselhamento financeiro.
+
+## Análise profunda (2026-12-08)
+
+Fonte: [ranking profundo de 2026-12-08](ranking-deep-2026-12-08.md).
+
+**Veredicto:** Vencedor da ronda leva quase tudo; newcomers €0; registo €139,73; top1 coldkey = 80%.
+
+#### Coortes (coldkeys novas)
+
+| Coorte | n | Sobrev. 3/7/15/30 d | €/dia mediana aos 3/7/15/30 d | Hoje: mediana / p25 / p75 | Média de vida: mediana / p25 / p75 | 1.º incentivo (mediana, d) | Nunca ganharam |
+|---|---|---|---|---|---|---|---|
+| ~30 d | 3 | 1,00/1,00/1,00/1,00 | €0,00/€0,00/€0,00/€0,00 | €0,00 / €0,00 / €0,00 | €0,64 / €0,32 / €0,70 | 14,55 | 1 |
+| ~20 d | 5 | 0,80/0,80/1,00/— | €0,00/€0,00/€0,00/— | €0,00 / €0,00 / €0,00 | €0,00 / €0,00 / €8,08 | 2,76 | 3 |
+| ~10 d | 4 | 1,00/0,75/—/— | €0,00/€0,00/—/— | €0,00 / €0,00 / €6,49 | €0,00 / €0,00 / €6,97 | 1,05 | 3 |
+
+#### Tendências (−30 / −20 / −10 / hoje)
+
+| Métrica | −30 d | −20 d | −10 d | hoje |
+|---|---|---|---|---|
+| Pago a miners (€/dia) | 12160 | 11634 | 8693 | 6751 |
+| Registo (€) | 139,73 | 139,73 | 139,73 | 139,73 |
+| Imunidade (dias) | 2,00 | 2,00 | 2,00 | 2,00 |
+| top10 / top20 | 0,94 / 1,00 | 0,94 / 1,00 | 0,94 / 1,00 | 0,94 / 1,00 |
+| ck1 / ck5 | 0,80 / 0,88 | 0,79 / 0,87 | 0,80 / 0,88 | 0,80 / 0,88 |
+| Coldkeys / UIDs a ganhar | 20 / 20 | 20 / 20 | 20 / 20 | 20 / 20 |
+| MinerBurned (−30/−20/−10/0 d) | 0,000 | 0,000 | 0,000 | 0,000 |
+
+Registo em 30 d: mín 0,990 / mediana 0,990 / máx 1,228 TAO, coeficiente de variação 0,03. Rotação: 27 UIDs novos em 30 d, 0,07 de coldkeys já presentes (rotação de chaves).
+
+**Código oficial (minos-protocol/minos_subnet):** Variant calling genómico (GATK/DeepVariant). Rondas de ~72 min; elegibilidade = 5 rondas válidas nas últimas 20. **O vencedor da ronda leva `winner_weight`** (winner-heavy) e #2…N dividem "dust" geométrico; `burn_rate` para o dono; valores vivos só na config da rede (não no repo). Um vencedor por coldkey.
+
+**Atividade da equipa (30 d):** 2 commits, último 29/11; última release v0.3.0 (09/2026). Sem issues abertas sobre scoring.
+
+**Custos e líquido:** CX43 (DeepVariant 16 GB). Re-registo amortizado ≈ €0,0/mês. Líquido base / conservador / p25: −€16 / −€16 / −€16.
+
+**Discord:** Miners usam agentes de código (Codex/Claude); custo de API.

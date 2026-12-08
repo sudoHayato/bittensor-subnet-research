@@ -1,6 +1,6 @@
 # SN79 MVTRX
 
-**Estado (2026-12-06/07): CONDICIONAL (teste barato, só com estratégia de trading com edge). Refresh 2026-12-07: mantém-se CONDICIONAL, nº 1 no [ranking de 2026-12-08](ranking-2026-12-08.md).**
+**Estado (2026-12-08, análise profunda): RED FLAG (desce de CONDICIONAL fraco)** — ver [ranking profundo de 2026-12-08](ranking-deep-2026-12-08.md). Antes: Estado (2026-12-06/07): CONDICIONAL (teste barato, só com estratégia de trading com edge). Refresh 2026-12-07: mantém-se CONDICIONAL, nº 1 no [ranking de 2026-12-08](ranking-2026-12-08.md).
 
 ## Links oficiais
 - GitHub: https://github.com/taos-im/sn-79
@@ -53,3 +53,39 @@ Ver [discord-notes/notes.md](../discord-notes/notes.md), #79 mvtrx: mudanças fr
 
 ---
 Dados: [`data/baseline-2026-12-06.json`](../data/baseline-2026-12-06.json). Ganhos são brutos (sem slippage, VPS, APIs). Não é aconselhamento financeiro.
+
+## Análise profunda (2026-12-08)
+
+Fonte: [ranking profundo de 2026-12-08](ranking-deep-2026-12-08.md).
+
+**Veredicto:** Sobrevivência a 15 d 47% e mediana no dia 15 = €0; a coorte de ~10 d está pior (30% vivos aos 7 d). Base +€51 mas conservador −€23.
+
+#### Coortes (coldkeys novas)
+
+| Coorte | n | Sobrev. 3/7/15/30 d | €/dia mediana aos 3/7/15/30 d | Hoje: mediana / p25 / p75 | Média de vida: mediana / p25 / p75 | 1.º incentivo (mediana, d) | Nunca ganharam |
+|---|---|---|---|---|---|---|---|
+| ~30 d | 45 | 0,73/0,49/0,42/0,38 | €6,97/€0,00/€0,00/€0,00 | €0,00 / €0,00 / €20,58 | €4,13 / €1,30 / €23,33 | 0,34 | 1 |
+| ~20 d | 21 | 0,67/0,57/0,57/— | €8,55/€1,63/€0,00/— | €0,00 / €0,00 / €0,00 | €4,39 / €0,41 / €13,81 | 0,46 | 1 |
+| ~10 d | 23 | 0,39/0,30/—/— | €0,00/€0,00/—/— | €0,00 / €0,00 / €0,00 | €0,29 / €0,07 / €1,26 | 0,47 | 2 |
+
+#### Tendências (−30 / −20 / −10 / hoje)
+
+| Métrica | −30 d | −20 d | −10 d | hoje |
+|---|---|---|---|---|
+| Pago a miners (€/dia) | 1224 | 1349 | 1156 | 1144 |
+| Registo (€) | 18,25 | 11,93 | 7,80 | 12,85 |
+| Imunidade (dias) | 1,00 | 1,00 | 1,00 | 1,00 |
+| top10 / top20 | 0,10 / 0,19 | 0,14 / 0,24 | 0,09 / 0,16 | 0,10 / 0,17 |
+| ck1 / ck5 | 0,16 / 0,48 | 0,10 / 0,41 | 0,13 / 0,44 | 0,21 / 0,42 |
+| Coldkeys / UIDs a ganhar | 44 / 249 | 46 / 244 | 45 / 244 | 54 / 247 |
+| MinerBurned (−30/−20/−10/0 d) | 0,000 | 0,000 | 0,000 | 0,000 |
+
+Registo em 30 d: mín 0,055 / mediana 0,089 / máx 0,170 TAO, coeficiente de variação 0,30. Rotação: 254 UIDs novos em 30 d, 0,85 de coldkeys já presentes (rotação de chaves).
+
+**Código oficial (taos-im/sn-79):** `taos/im/validator/reward.py`: Kappa-3 (desempenho ajustado ao risco de queda) em livros de ordens simulados (384 livros na 0.6.9), fator de P&L realizado numa janela de lookback, mais GenTRX; duas pools (trading + training). Gate de atividade e shrinkage de skill: exige skill consistente em muitos livros. Histórico ponderado. TEAM (Discord): grupos rotativos têm ~2/3 dos slots/paga.
+
+**Atividade da equipa (30 d):** 6 commits de release, último 07/12 (0.6.9). **Issues:** 1 aberta: #7 (25/11) pedido de clarificação da versão do validador e da config de 256 livros.
+
+**Custos e líquido:** CX33 (min_compute 4c/4GB). Re-registo amortizado ≈ €13,6/mês. Líquido base / conservador / p25: +€51 / −€23 / −€14.
+
+**Discord:** TEAM: grupos rotativos com ~2/3 dos slots/paga.
