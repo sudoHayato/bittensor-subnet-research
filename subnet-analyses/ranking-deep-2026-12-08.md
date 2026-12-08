@@ -259,7 +259,7 @@ Registo em 30 d: mín 0,100 / mediana 0,100 / máx 0,125 TAO, coeficiente de var
 
 ### SN18 Zeus — RED FLAG
 
-**Veredicto:** 95% para o vencedor. Newcomers ganham ~€0,9–1,2/dia; registo €141 → payback >150 dias. Duas coldkeys novas que ganham ~€300/dia são as vencedoras, não o newcomer típico.
+**Veredicto:** 95% para o vencedor. Newcomers ganham ~€0,9–1,2/dia; registo €141 → payback ~230 dias. Duas coldkeys novas que ganham ~€300/dia são as vencedoras, não o newcomer típico.
 
 **Coortes (coldkeys novas):**
 
