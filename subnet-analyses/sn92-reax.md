@@ -1,6 +1,16 @@
 # SN92 REAX
 
-**Estado (2026-12-06/07): NÃO PARA ORÇAMENTO PEQUENO**
+**Estado (2026-12-08): NO-GO para 3090/4090 (RED FLAG)**. Análise a fundo: [deepdive-sn50-sn92-2026-12-08.md](deepdive-sn50-sn92-2026-12-08.md)
+
+## Atualização 2026-12-08
+- As pools antigas (incluindo a s1-fast, a única para 24 GB) **terminam a 2026-12-11 às 14:00 UTC** (Inference Mining v2, regras v1.3).
+- O próximo modelo da s1-fast (Blink) é só para Blackwell ≥32 GB. Está em curso a transição para TEE obrigatório (RTX PRO 6000 Server/H100/H200/B200).
+- Para uma GPU de 24 GB sobra o pot Torchcast-4B: ≈€64/dia no total, dominado por 2 operadores. Operadores pequenos levam €1,4–7,5/dia.
+- Hoje, uma GPU na s1-fast ganha €5,3–8,5/dia. Custo de uma 3090 na Vast: ≈€140/mês; de uma 4090: ≈€343/mês (mediana on-demand).
+- A mediana de recém-chegados na chain (≈€9,7/dia aos 7 d) vem sobretudo do keep-alive da competição de fine-tuning (€9,74/dia), não de servir inferência.
+- Validador único (o dono, 83% do stake). Registo de 0,5 TAO (€70,80) com 1 dia de imunidade. Regras mudam "sem aviso prévio".
+- Líquido estimado depois de 11/12: 3090 ≈ −€50/mês; 4090 ≈ −€250/mês.
+- **As métricas abaixo (06/12) ficam só como histórico.**
 
 ## Links oficiais
 - GitHub: https://github.com/reaxlabs/reax-subnet
