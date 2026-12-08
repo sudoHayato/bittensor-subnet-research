@@ -1,6 +1,6 @@
 # SN28 SayGM
 
-**Estado (2026-12-06/07): AMARELO: custo não verificado**
+**Estado (2026-12-08, análise profunda): RED FLAG para iniciante (custo real desconhecido)** — ver [ranking profundo de 2026-12-08](ranking-deep-2026-12-08.md). Antes: Estado (2026-12-06/07): AMARELO: custo não verificado
 
 ## Links oficiais
 - GitHub: https://github.com/taostat/gm-miner
@@ -33,3 +33,39 @@ Evidência registada na baseline: Fresh coldkeys survive 100% and earn ~EUR6/day
 
 ---
 Dados: [`data/baseline-2026-12-06.json`](../data/baseline-2026-12-06.json). Ganhos são brutos (sem slippage, VPS, APIs). Não é aconselhamento financeiro.
+
+## Análise profunda (2026-12-08)
+
+Fonte: [ranking profundo de 2026-12-08](ranking-deep-2026-12-08.md).
+
+**Veredicto:** Os €26/dia brutos são, pelo código, ≤ ao valor em USD servido aos compradores, que o miner pagou ao fornecedor. O lucro é só a margem de sourcing; com pool sobre-subscrito paga-se < $1 por $1. Precisa de capital para tokens + Phala. Não é exclusão por hardware.
+
+#### Coortes (coldkeys novas)
+
+| Coorte | n | Sobrev. 3/7/15/30 d | €/dia mediana aos 3/7/15/30 d | Hoje: mediana / p25 / p75 | Média de vida: mediana / p25 / p75 | 1.º incentivo (mediana, d) | Nunca ganharam |
+|---|---|---|---|---|---|---|---|
+| ~30 d | 22 | 1,00/1,00/1,00/1,00 | €1,11/€3,95/€0,00/€0,00 | €1,52 / €0,00 / €30,01 | €14,44 / €5,02 / €22,59 | 0,34 | 0 |
+| ~20 d | 15 | 1,00/1,00/1,00/— | €24,55/€0,00/€0,00/— | €0,00 / €0,00 / €52,61 | €30,26 / €23,50 / €95,70 | 0,63 | 1 |
+| ~10 d | 14 | 1,00/1,00/—/— | €27,53/€32,33/—/— | €32,67 / €0,97 / €53,78 | €76,67 / €58,89 / €101,57 | 0,33 | 0 |
+
+#### Tendências (−30 / −20 / −10 / hoje)
+
+| Métrica | −30 d | −20 d | −10 d | hoje |
+|---|---|---|---|---|
+| Pago a miners (€/dia) | 8291 | 8403 | 7559 | 6133 |
+| Registo (€) | 27,85 | 27,85 | 27,85 | 27,85 |
+| Imunidade (dias) | 0,50 | 0,50 | 0,50 | 0,50 |
+| top10 / top20 | 0,61 / 0,78 | 0,60 / 0,76 | 0,42 / 0,59 | 0,40 / 0,55 |
+| ck1 / ck5 | 0,44 / 0,64 | 0,24 / 0,52 | 0,19 / 0,39 | 0,11 / 0,31 |
+| Coldkeys / UIDs a ganhar | 77 / 88 | 109 / 127 | 87 / 108 | 104 / 124 |
+| MinerBurned (−30/−20/−10/0 d) | 0,001 | 0,001 | 0,001 | 0,001 |
+
+Registo em 30 d: mín 0,197 / mediana 0,197 / máx 0,234 TAO, coeficiente de variação 0,04. Rotação: 134 UIDs novos em 30 d, 0,12 de coldkeys já presentes (rotação de chaves).
+
+**Código oficial (taostat/gm-miner, taostat/gm-validator):** **Revenda de API de LLM.** O miner traz chaves pagas (Anthropic/OpenAI/…) e uma conta Phala (CVM Intel TDX alugada, `tdx.small`/`tdx.medium`). Declara um desconto sobre o retalho. Validador (`taostat/gm-validator`, `alpha_economics.py`): `peso_i = consumed_usd_i / pool_usd`, com `pool_usd = emissão × 0,41 × preço do alpha`; se a procura é menor que o pool o resto vai para burn (UID do dono); se é maior, renormaliza para baixo. Ou seja: **recebes em alpha, no máximo, o valor em dólares que serviste**, e pagaste o upstream do teu bolso. O lucro é a margem entre o que pagas ao fornecedor e o que te é pago (MinerBurned ~0 → pool sobre-subscrito → paga < $1 por $1 servido). Correção ao ranking anterior: o TDX é **alugado** (Phala ~€41/mês), não exige hardware próprio — o problema é económico, não de hardware.
+
+**Atividade da equipa (30 d):** gm-miner 31 commits, último 08/12; 10 releases (v0.6.6-dev a 08/12); gm-validator ativo (push 02/12). Sem issues abertas sobre scoring.
+
+**Custos e líquido:** Phala tdx.small ~€41 + gasto em API upstream (≈ receita bruta). Re-registo amortizado ≈ €0,0/mês. Líquido base / conservador / p25: n/d / n/d / n/d.
+
+**Discord:** Dono = Taostats (mogmachine). Sem info de mineração no Discord.
