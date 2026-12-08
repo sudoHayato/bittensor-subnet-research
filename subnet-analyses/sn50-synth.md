@@ -1,6 +1,16 @@
 # SN50 Synth
 
-**Estado (2026-12-06/07): CONDICIONAL-RENDIMENTO BAIXO (para aprender, não como rendimento)**
+**Estado (2026-12-08): NO-GO para iniciante sem modelo com vantagem própria (RED FLAG)**. Análise a fundo: [deepdive-sn50-sn92-2026-12-08.md](deepdive-sn50-sn92-2026-12-08.md)
+
+## Atualização 2026-12-08 — mudança de regime (BX)
+- Desde 2026-11-25 os pagamentos já não seguem o código CRPS de `synth-subnet`. O validador único (UID 1, ≈65,5% do stake) aplica a regra "BX" publicada em synth.arbos.life/llm.txt (v2.9). O minerador faz push das previsões (não precisa de porta aberta).
+- Crédito = ganho de log-score sobre um modelo da casa, que absorve todas as previsões publicadas há ≥24 h. Copiar, ou usar só dados públicos, dá ≈0.
+- Dívida de entrada de 1 nat por pot, mais rampa de 9,1 dias. O registo custa 0,0938 TAO (€13,28) e 50% fica bloqueado como colateral.
+- Registos desde 30/11 (n=46): acumulado mediano €0,02; quem tem ≥7 d ganha ≈€0,20/dia (keep-alive). Há 2 grandes vencedores (€389 e €423 acumulados).
+- Concentração: top 10 de UIDs 14,6% → 74% em 30 d; o top 5 de cada pot leva 80–93%.
+- ≈30 versões das regras em 15 dias; neste momento um make-up retroativo ocupa 25% dos pesos.
+- Líquido estimado, caso base: ≈ −€3/mês (VPS incluído), mais €13 de registo.
+- **As métricas abaixo (06/12) são do regime anterior e ficam só como histórico.**
 
 ## Links oficiais
 - GitHub: https://github.com/mode-network/synth-subnet
